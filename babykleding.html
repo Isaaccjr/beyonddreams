@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="nl" data-mode="particulier" data-page="dienst">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Babykleding · Beyond Dreams</title>
+  <meta name="description" content="Gepersonaliseerd borduurwerk voor babykleding. Subtiel, persoonlijk en op maat gemaakt, als kraamcadeau of voor je eigen kleintje.">
+  <meta name="theme-color" content="#2e33a1">
+  <script>
+    // Dienstpagina's zijn voor particulieren; de zakelijke versie volgt later.
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Deze pagina is gemaakt met tools/maak-paginas.mjs. Pas de tekst daar aan en draai het script opnieuw. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <clipPath id="moon" clipPathUnits="objectBoundingBox">
+      <path d="M.5011 0A.5 .5 0 1 0 .9621 .6913A.42 .42 0 1 1 .5011 0Z"/>
+    </clipPath>
+    <!-- Iconen voor het aanbod, getekend als lijnwerk -->
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3 4 5.5 2 9.5 5 11 6 9.5V21h12V9.5l1 1.5 3-1.5-2-4L16 3q-2 2.5-4 2.5T8 3Z"/></symbol>
+    <symbol id="i-romper" viewBox="0 0 24 24"><path d="M8 3q4 2.5 8 0l3.5 2L21 8.5l-3 1-1-1V16q0 3.5-2.5 4.5Q12 19 9.5 20.5 7 19.5 7 16V8.5l-1 1-3-1L4.5 5Z"/><path d="M10.5 17.5h3"/></symbol>
+    <symbol id="i-needle" viewBox="0 0 24 24"><path d="M4.5 19.5 17.5 6.5"/><path d="M16.2 4.6a1.9 1.9 0 1 1 3.2 2"/><path d="M19 6c3 3.5-4.5 6-2.5 9.5S11 21 7.5 18.5"/></symbol>
+    <symbol id="i-easel" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="11" rx="1"/><path d="M8 14 5.5 21M16 14l2.5 7M12 14v7M8 7.5h8M9.5 10.5h5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="4" rx="1"/><path d="M4.5 13v8h15v-8M12 9v12"/><path d="M12 9C9.5 4.5 5 6.5 8.5 9M12 9c2.5-4.5 7-2.5 3.5 0"/></symbol>
+    <symbol id="i-logo-shirt" viewBox="0 0 24 24"><path d="M8 3 4 5.5 2 9.5 5 11 6 9.5V21h12V9.5l1 1.5 3-1.5-2-4L16 3q-2 2.5-4 2.5T8 3Z"/><circle cx="14.5" cy="10.5" r="1.8"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 20c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6"/><circle cx="16.5" cy="9" r="2.5"/><path d="M15.5 14.4c3.2-.5 5.5 2 5.5 5.6"/></symbol>
+    <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M10 5.5a2 2 0 1 1 2 2V9L3.4 15.6c-.8.7-.3 1.9.7 1.9h15.8c1 0 1.5-1.2.7-1.9L12 9"/></symbol>
+    <symbol id="i-towel" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M4 7h16M4 16h16"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  </svg>
+
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+
+  <div class="modebar">
+    <div class="modebar__tabs" role="group" aria-label="Kies voor wie">
+      <a class="modebar__tab" href="index.html" aria-current="true">Particulier</a>
+      <a class="modebar__tab" href="index.html?voor=zakelijk">Zakelijk</a>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Hoofdmenu">
+    <a class="nav__logo" href="index.html" aria-label="Beyond Dreams, naar de homepagina">
+      <img src="fotos/logo/Logo_Nieuw-zwart-zonder-achtergrond.png" width="1920" height="1920" alt="Beyond Dreams, personalize every moment">
+    </a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav__links" id="nav-links">
+      <div class="nav__group">
+        <button class="link nav__toggle" type="button" aria-expanded="false" aria-controls="drop-borduurwerk" data-current>Borduurwerk</button>
+        <div class="nav__drop" id="drop-borduurwerk">
+          <a href="kleding-en-textiel.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shirt"/></svg></span>Kleding &amp; textiel</a>
+          <a href="babykleding.html" aria-current="page"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-romper"/></svg></span>Babykleding</a>
+          <a href="op-aanvraag.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-needle"/></svg></span>Op aanvraag</a>
+        </div>
+      </div>
+      <div class="nav__group">
+        <button class="link nav__toggle" type="button" aria-expanded="false" aria-controls="drop-events">Events &amp; Cadeaus</button>
+        <div class="nav__drop" id="drop-events">
+          <a href="welkomstborden.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-easel"/></svg></span>Welkomstborden</a>
+          <a href="event-items.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg></span>Event items</a>
+        </div>
+      </div>
+      <a class="link" href="index.html#werk">Werk</a>
+      <a class="link" href="index.html#over">Over mij</a>
+      <a class="link" href="index.html#reviews">Reviews</a>
+    </div>
+    <div class="nav__end">
+      <a class="link" href="#contact">Contact</a>
+      <a class="button" href="#contact"><span class="moon-dot" aria-hidden="true"></span>Offerte</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero__card">
+      <span class="hero__moon" aria-hidden="true"></span>
+      <div class="hero__text">
+        <h1 data-rise style="--i:0">Klein, zacht en persoonlijk</h1>
+        <p class="hero__lead" data-rise style="--i:1">Gepersonaliseerd borduurwerk voor babykleding. Subtiel, persoonlijk en op maat gemaakt, als kraamcadeau of voor je eigen kleintje.</p>
+        <div class="hero__actions" data-rise style="--i:2">
+          <a class="button" href="#contact"><span class="moon-dot" aria-hidden="true"></span>Offerte aanvragen</a>
+          <a class="link" href="#voorbeelden">Bekijk voorbeelden</a>
+        </div>
+      </div>
+      <p class="hero__facts" data-rise style="--i:3">
+        <strong>Vanaf € 20</strong>
+        <span>Babykleding · Zoetermeer</span>
+      </p>
+    </div>
+    <figure class="hero__photos" aria-label="Babykleding uit het atelier">
+      <img class="is-current" src="fotos/werk/meetlint.jpg" width="1707" height="2560" alt="Een meetlint op zacht wit textiel" fetchpriority="high">
+      <img src="fotos/werk/borduurmachine.jpg" width="1707" height="2560" alt="De borduurmachine in het atelier" loading="lazy">
+      <img src="fotos/werk/kist-nathaniel.jpg" width="1600" height="1200" alt="Een houten kist met de naam Nathaniel en 2 jaar" loading="lazy">
+    </figure>
+  </header>
+
+  <main id="inhoud">
+
+    <section class="offer wrap" aria-labelledby="opties-title">
+      <div class="offer__intro">
+        <h2 class="head" id="opties-title" data-reveal>Wat ik borduur</h2>
+        <p data-reveal style="--i:1">Een naam, een geboortedatum of initialen, in zachte kleuren of juist opvallend.</p>
+      </div>
+      <ul class="menu" style="margin-top:64px">
+        <li data-reveal style="--i:0"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-romper"/></svg></span><div><p class="menu__row"><span>Rompertjes</span></p><p>Met de naam of initialen op de borst.</p></div></li>
+        <li data-reveal style="--i:1"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-towel"/></svg></span><div><p class="menu__row"><span>Dekentjes en doekjes</span></p><p>Een naam in de hoek van een dekentje, hydrofiele doek of knuffeldoek.</p></div></li>
+        <li data-reveal style="--i:0"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg></span><div><p class="menu__row"><span>Kraamcadeaus</span></p><p>Een persoonlijk cadeau voor een nieuwe baby, klaar om te geven.</p></div></li>
+        <li data-reveal style="--i:1"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-hanger"/></svg></span><div><p class="menu__row"><span>Je eigen babykleding</span></p><p>Heb je al een kledingstuk? Lever het aan en ik borduur de naam erop.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="studio wrap" id="studio" aria-labelledby="studio-title">
+      <div class="studio__list">
+        <h2 id="studio-title" data-reveal>Probeer het uit</h2>
+        <div class="studio__items" data-show="particulier" data-reveal style="--i:1">
+          <button type="button" data-item="hoodie" aria-pressed="false">Hoodie</button>
+          <button type="button" data-item="romper" aria-pressed="true">Rompertje</button>
+          <button type="button" data-item="towel" aria-pressed="false">Handdoek</button>
+          <button type="button" data-item="board" aria-pressed="false">Welkomstbord</button>
+        </div>
+
+        <form class="studio__controls" id="studio-form" data-reveal style="--i:2">
+          <div>
+            <label for="s-text">Tekst</label>
+            <input class="field" id="s-text" name="tekst" type="text" maxlength="18" value="Noor" autocomplete="off" spellcheck="false">
+          </div>
+          <fieldset>
+            <legend>Letter</legend>
+            <div class="toggle">
+              <label><input type="radio" name="letter" value="script" checked><span>Sierlijk</span></label>
+              <label><input type="radio" name="letter" value="sans"><span>Strak</span></label>
+            </div>
+          </fieldset>
+          <fieldset>
+            <legend>Kleur garen</legend>
+            <div class="swatches">
+              <label title="Indigo"><input type="radio" name="garen" value="#2e33a1" checked><span style="--c:#2e33a1"></span><span class="sr-only">Indigo</span></label>
+              <label title="Lila"><input type="radio" name="garen" value="#dd89ff"><span style="--c:#dd89ff"></span><span class="sr-only">Lila</span></label>
+              <label title="Roze"><input type="radio" name="garen" value="#e9b5cc"><span style="--c:#e9b5cc"></span><span class="sr-only">Roze</span></label>
+              <label title="Zwart"><input type="radio" name="garen" value="#000000"><span style="--c:#000000"></span><span class="sr-only">Zwart</span></label>
+              <label title="Grijs"><input type="radio" name="garen" value="#9b9b9b"><span style="--c:#9b9b9b"></span><span class="sr-only">Grijs</span></label>
+              <label title="Goud"><input type="radio" name="garen" value="#c39a3e"><span style="--c:#c39a3e"></span><span class="sr-only">Goud</span></label>
+            </div>
+          </fieldset>
+        </form>
+        <a class="button studio__cta" id="s-send" href="mailto:info@beyond-dreams.nl?subject=Offerteaanvraag" data-reveal style="--i:3"><span class="moon-dot" aria-hidden="true"></span>Vraag dit ontwerp aan</a>
+      </div>
+
+      <div class="studio__stage" data-reveal style="--i:1">
+        <span class="studio__hoop" aria-hidden="true"><span class="studio__fabric"></span><span class="studio__screw"></span></span>
+        <svg class="studio__svg" viewBox="0 0 400 400" role="img" aria-labelledby="s-preview-label">
+          <title id="s-preview-label">Voorbeeld van je borduurwerk</title>
+          <defs>
+            <!-- satijnsteek: schuine draden in de kleur van het garen -->
+            <pattern id="satin" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+              <rect width="5" height="5" fill="currentColor"/>
+              <rect width="1.2" height="5" fill="#ffffff" fill-opacity="0.22"/>
+            </pattern>
+          </defs>
+          <g class="item" data-shape="hoodie">
+            <path class="cloth" d="M120 120L160 95Q200 128 240 95L280 120L342 205L310 228L284 196L284 362L116 362L116 196L90 228L58 205Z"/>
+            <path class="cloth-shade" d="M160 95Q200 34 240 95Q200 128 160 95Z"/>
+            <path class="cloth-shade" d="M148 292L252 292L266 346L134 346Z"/>
+          </g>
+          <g class="item" data-shape="romper" hidden>
+            <path class="cloth" d="M150 90Q200 118 250 90L300 120L322 166L286 182L270 160L270 300Q270 342 236 352L226 346Q200 330 174 346L164 352Q130 342 130 300L130 160L114 182L78 166L100 120Z"/>
+            <path class="cloth-shade" d="M150 90Q200 118 250 90L244 84Q200 108 156 84Z"/>
+          </g>
+          <g class="item" data-shape="towel" hidden>
+            <rect class="cloth" x="88" y="68" width="224" height="292" rx="8"/>
+            <rect class="cloth-shade" x="88" y="292" width="224" height="34"/>
+            <rect class="cloth-shade" x="88" y="96" width="224" height="10"/>
+          </g>
+          <g class="item" data-shape="board" hidden>
+            <path class="wood" d="M150 300L128 386L140 388L162 302ZM250 300L272 386L260 388L238 302ZM194 300H206V392H194Z"/>
+            <rect class="cloth" x="92" y="46" width="216" height="268" rx="6"/>
+            <rect class="cloth-shade" x="106" y="60" width="188" height="240" rx="4" fill-opacity="0.45"/>
+          </g>
+          <g class="item" data-shape="polo" hidden>
+            <path class="cloth" d="M130 110L176 92L200 118L224 92L270 110L332 172L302 202L276 176L276 362L124 362L124 176L98 202L68 172Z"/>
+            <path class="cloth-shade" d="M176 92L200 118L224 92L216 88L200 104L184 88Z"/>
+            <rect class="cloth-shade" x="195" y="112" width="10" height="56" rx="3"/>
+          </g>
+          <g class="item" data-shape="tote" hidden>
+            <path class="cloth-shade" d="M150 150V118Q150 70 200 70Q250 70 250 118V150H236V118Q236 84 200 84Q164 84 164 118V150Z"/>
+            <rect class="cloth" x="104" y="148" width="192" height="218" rx="6"/>
+          </g>
+          <text class="stitch-text" id="s-stitch" x="200" y="210" text-anchor="middle" dominant-baseline="middle" fill="url(#satin)" stroke="currentColor" stroke-width="1.4" font-size="64">Noor</text>
+        </svg>
+        <p class="studio__price" aria-live="polite"><strong id="s-price">Vanaf € 15</strong><span id="s-price-note">Kleding en textiel</span></p>
+      </div>
+    </section>
+
+    <section class="info wrap" aria-labelledby="weten-title">
+      <h2 class="head" id="weten-title" data-reveal>Goed om te weten</h2>
+      <dl data-reveal style="--i:1">
+        <div><dt>Prijs</dt><dd>Vanaf € 20</dd></div>
+        <div><dt>Je kiest</dt><dd>Item, naam, letter en garen</dd></div>
+        <div><dt>Populair</dt><dd>Naam met geboortedatum</dd></div>
+        <div><dt>Aanleveren</dt><dd>Eigen babykleding mag altijd</dd></div>
+      </dl>
+    </section>
+
+    <section class="examples" id="voorbeelden" aria-labelledby="voorbeelden-title">
+      <div class="work__head wrap">
+        <h2 class="head" id="voorbeelden-title" data-reveal>Voorbeelden</h2>
+        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto om hem groot te bekijken.</p>
+      </div>
+      <div class="tiles">
+        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: een meetlint op zacht wit textiel"><img src="fotos/werk/meetlint.jpg" width="1707" height="2560" alt="Een meetlint op zacht wit textiel" loading="lazy"></button><figcaption>Babykleding</figcaption></figure>
+        <div class="tile tile--a" data-reveal style="--i:1"><span class="tile__word">Baby</span><span class="tile__cap">Vanaf € 20</span></div>
+        <figure class="tile tile--photo" data-reveal style="--i:1"><button type="button" aria-label="Bekijk groot: de borduurmachine in het atelier"><img src="fotos/werk/borduurmachine.jpg" width="1707" height="2560" alt="De borduurmachine in het atelier" loading="lazy"></button><figcaption>Babykleding</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: een houten kist met de naam nathaniel en 2 jaar"><img src="fotos/werk/kist-nathaniel.jpg" width="1600" height="1200" alt="Een houten kist met de naam Nathaniel en 2 jaar" loading="lazy"></button><figcaption>Babykleding</figcaption></figure>
+      </div>
+      <dialog class="lightbox" id="lightbox" aria-label="Foto groot bekijken">
+        <button class="button button--light lightbox__close" type="button" data-close>Sluiten</button>
+        <img src="" alt="">
+        <p></p>
+      </dialog>
+    </section>
+
+    <section class="faq wrap" aria-labelledby="vragen-title">
+      <h2 class="head" id="vragen-title" data-reveal>Veelgestelde vragen</h2>
+      <div class="faq__list">
+        <details data-reveal style="--i:0" open><summary>Kan ik ook de geboortedatum laten borduren?</summary><p>Ja. Een naam met datum is een mooi en populair kraamcadeau. Laat weten wat je wilt, dan maak ik een voorstel.</p></details>
+        <details data-reveal style="--i:1"><summary>Kan ik zelf babykleding aanleveren?</summary><p>Ja, dat kan. Lever het schoon aan, dan kijk ik naar de stof en de beste plek.</p></details>
+        <details data-reveal style="--i:2"><summary>Is het geschikt als kraamcadeau?</summary><p>Zeker. Vertel bij je aanvraag dat het een cadeau is, dan stemmen we de kleuren en de afwerking daarop af.</p></details>
+        <details data-reveal style="--i:3"><summary>Hoe was ik het?</summary><p>Was het binnenstebuiten op een lage temperatuur en strijk niet direct over het borduurwerk.</p></details>
+      </div>
+    </section>
+
+    <section class="others wrap" aria-labelledby="meer-title">
+      <h2 class="head" id="meer-title" data-reveal>Meer diensten</h2>
+      <ul>
+        <li data-reveal style="--i:0"><a href="kleding-en-textiel.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shirt"/></svg></span><span class="others__name">Kleding &amp; textiel</span><span class="others__price">vanaf € 15</span></a></li>
+        <li data-reveal style="--i:1"><a href="op-aanvraag.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-needle"/></svg></span><span class="others__name">Op aanvraag</span><span class="others__price">prijs op aanvraag</span></a></li>
+        <li data-reveal style="--i:0"><a href="welkomstborden.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-easel"/></svg></span><span class="others__name">Welkomstborden</span><span class="others__price">vanaf € 55</span></a></li>
+        <li data-reveal style="--i:1"><a href="event-items.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg></span><span class="others__name">Event items</span><span class="others__price">prijs op aanvraag</span></a></li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="coupon" data-reveal>
+        <div class="coupon__left">
+          <h2 id="contact-title">Vertel me je idee</h2>
+          <p>Je aanvraag voor babykleding: vertel wat je zoekt en voor welke gelegenheid. Je hoort snel van me. Liever direct mailen? <a class="link" href="mailto:info@beyond-dreams.nl">info@beyond-dreams.nl</a></p>
+        </div>
+        <form id="contact-form" action="mailto:info@beyond-dreams.nl" method="post" enctype="text/plain" data-service="Babykleding">
+          <label class="sr-only" for="c-name">Naam</label>
+          <input class="field" id="c-name" name="naam" type="text" placeholder="Naam" autocomplete="name" required>
+          <label class="sr-only" for="c-mail">E-mail</label>
+          <input class="field" id="c-mail" name="email" type="email" placeholder="E-mail" autocomplete="email" required>
+          <label class="sr-only" for="c-phone">Telefoonnummer</label>
+          <input class="field" id="c-phone" name="telefoon" type="tel" placeholder="Telefoonnummer" autocomplete="tel">
+          <label class="sr-only" for="c-idea">Je idee</label>
+          <textarea class="field" id="c-idea" name="idee" placeholder="Vertel kort wat je idee is en voor welke gelegenheid het bedoeld is"></textarea>
+          <button class="coupon__submit" type="submit">Verstuur aanvraag</button>
+          <p class="coupon__note" id="c-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__mark" aria-hidden="true" data-reveal>
+      <span class="big-moon"></span>
+      <p>Beyond Dreams</p>
+    </div>
+    <div class="footer__cols">
+      <ul>
+        <li>Pagina's</li>
+        <li><a class="link" href="index.html">Home</a></li>
+        <li><a class="link" href="kleding-en-textiel.html">Kleding &amp; textiel</a></li>
+        <li><a class="link" href="babykleding.html">Babykleding</a></li>
+        <li><a class="link" href="op-aanvraag.html">Op aanvraag</a></li>
+        <li><a class="link" href="welkomstborden.html">Welkomstborden</a></li>
+        <li><a class="link" href="event-items.html">Event items</a></li>
+        <li><a class="link" href="index.html#reviews">Reviews</a></li>
+        <li><a class="link" href="index.html#contact">Contact</a></li>
+      </ul>
+      <ul>
+        <li>Voor wie</li>
+        <li><a class="link" href="index.html">Particulier</a></li>
+        <li><a class="link" href="index.html?voor=zakelijk">Zakelijk</a></li>
+      </ul>
+      <ul>
+        <li>Contact</li>
+        <li><a class="link" href="mailto:info@beyond-dreams.nl">info@beyond-dreams.nl</a></li>
+        <li><a class="link" href="https://instagram.com/beyonddreams._" rel="noopener">Instagram</a></li>
+      </ul>
+      <ul class="footer__wide">
+        <li>Gegevens</li>
+        <li>Gevestigd in Zoetermeer</li>
+        <li>KVK 89466535</li>
+        <li>Btw NL004732837B53</li>
+      </ul>
+    </div>
+    <div class="footer__legal">
+      <p>© 2026 Beyond Dreams · Alle rechten voorbehouden</p>
+      <a class="button" href="#contact"><span class="moon-dot" aria-hidden="true"></span>Offerte aanvragen</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

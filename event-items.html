@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="nl" data-mode="particulier" data-page="dienst">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Event items · Beyond Dreams</title>
+  <meta name="description" content="Gepersonaliseerde items voor gasten of als blijvende herinnering, voor events, life events en andere bijzondere momenten.">
+  <meta name="theme-color" content="#2e33a1">
+  <script>
+    // Dienstpagina's zijn voor particulieren; de zakelijke versie volgt later.
+    document.documentElement.classList.add('js');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Deze pagina is gemaakt met tools/maak-paginas.mjs. Pas de tekst daar aan en draai het script opnieuw. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <clipPath id="moon" clipPathUnits="objectBoundingBox">
+      <path d="M.5011 0A.5 .5 0 1 0 .9621 .6913A.42 .42 0 1 1 .5011 0Z"/>
+    </clipPath>
+    <!-- Iconen voor het aanbod, getekend als lijnwerk -->
+    <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 3 4 5.5 2 9.5 5 11 6 9.5V21h12V9.5l1 1.5 3-1.5-2-4L16 3q-2 2.5-4 2.5T8 3Z"/></symbol>
+    <symbol id="i-romper" viewBox="0 0 24 24"><path d="M8 3q4 2.5 8 0l3.5 2L21 8.5l-3 1-1-1V16q0 3.5-2.5 4.5Q12 19 9.5 20.5 7 19.5 7 16V8.5l-1 1-3-1L4.5 5Z"/><path d="M10.5 17.5h3"/></symbol>
+    <symbol id="i-needle" viewBox="0 0 24 24"><path d="M4.5 19.5 17.5 6.5"/><path d="M16.2 4.6a1.9 1.9 0 1 1 3.2 2"/><path d="M19 6c3 3.5-4.5 6-2.5 9.5S11 21 7.5 18.5"/></symbol>
+    <symbol id="i-easel" viewBox="0 0 24 24"><rect x="4.5" y="3" width="15" height="11" rx="1"/><path d="M8 14 5.5 21M16 14l2.5 7M12 14v7M8 7.5h8M9.5 10.5h5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="4" rx="1"/><path d="M4.5 13v8h15v-8M12 9v12"/><path d="M12 9C9.5 4.5 5 6.5 8.5 9M12 9c2.5-4.5 7-2.5 3.5 0"/></symbol>
+    <symbol id="i-logo-shirt" viewBox="0 0 24 24"><path d="M8 3 4 5.5 2 9.5 5 11 6 9.5V21h12V9.5l1 1.5 3-1.5-2-4L16 3q-2 2.5-4 2.5T8 3Z"/><circle cx="14.5" cy="10.5" r="1.8"/></symbol>
+    <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3.5 20c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6"/><circle cx="16.5" cy="9" r="2.5"/><path d="M15.5 14.4c3.2-.5 5.5 2 5.5 5.6"/></symbol>
+    <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M10 5.5a2 2 0 1 1 2 2V9L3.4 15.6c-.8.7-.3 1.9.7 1.9h15.8c1 0 1.5-1.2.7-1.9L12 9"/></symbol>
+    <symbol id="i-towel" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M4 7h16M4 16h16"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+  </svg>
+
+  <a class="skip" href="#inhoud">Naar de inhoud</a>
+
+  <div class="modebar">
+    <div class="modebar__tabs" role="group" aria-label="Kies voor wie">
+      <a class="modebar__tab" href="index.html" aria-current="true">Particulier</a>
+      <a class="modebar__tab" href="index.html?voor=zakelijk">Zakelijk</a>
+    </div>
+  </div>
+
+  <nav class="nav" aria-label="Hoofdmenu">
+    <a class="nav__logo" href="index.html" aria-label="Beyond Dreams, naar de homepagina">
+      <img src="fotos/logo/Logo_Nieuw-zwart-zonder-achtergrond.png" width="1920" height="1920" alt="Beyond Dreams, personalize every moment">
+    </a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav__links" id="nav-links">
+      <div class="nav__group">
+        <button class="link nav__toggle" type="button" aria-expanded="false" aria-controls="drop-borduurwerk">Borduurwerk</button>
+        <div class="nav__drop" id="drop-borduurwerk">
+          <a href="kleding-en-textiel.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shirt"/></svg></span>Kleding &amp; textiel</a>
+          <a href="babykleding.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-romper"/></svg></span>Babykleding</a>
+          <a href="op-aanvraag.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-needle"/></svg></span>Op aanvraag</a>
+        </div>
+      </div>
+      <div class="nav__group">
+        <button class="link nav__toggle" type="button" aria-expanded="false" aria-controls="drop-events" data-current>Events &amp; Cadeaus</button>
+        <div class="nav__drop" id="drop-events">
+          <a href="welkomstborden.html"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-easel"/></svg></span>Welkomstborden</a>
+          <a href="event-items.html" aria-current="page"><span class="nav__drop-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg></span>Event items</a>
+        </div>
+      </div>
+      <a class="link" href="index.html#werk">Werk</a>
+      <a class="link" href="index.html#over">Over mij</a>
+      <a class="link" href="index.html#reviews">Reviews</a>
+    </div>
+    <div class="nav__end">
+      <a class="link" href="#contact">Contact</a>
+      <a class="button" href="#contact"><span class="moon-dot" aria-hidden="true"></span>Offerte</a>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="hero__card">
+      <span class="hero__moon" aria-hidden="true"></span>
+      <div class="hero__text">
+        <h1 data-rise style="--i:0">Herinneringen voor je gasten</h1>
+        <p class="hero__lead" data-rise style="--i:1">Gepersonaliseerde items voor gasten of als blijvende herinnering, voor events, life events en andere bijzondere momenten.</p>
+        <div class="hero__actions" data-rise style="--i:2">
+          <a class="button" href="#contact"><span class="moon-dot" aria-hidden="true"></span>Offerte aanvragen</a>
+          <a class="link" href="#voorbeelden">Bekijk voorbeelden</a>
+        </div>
+      </div>
+      <p class="hero__facts" data-rise style="--i:3">
+        <strong>Op aanvraag</strong>
+        <span>Event items · Zoetermeer</span>
+      </p>
+    </div>
+    <figure class="hero__photos" aria-label="Event items uit het atelier">
+      <img class="is-current" src="fotos/werk/kist-nathaniel.jpg" width="1600" height="1200" alt="Een houten kist met de naam Nathaniel en 2 jaar" fetchpriority="high">
+      <img src="fotos/werk/welkomstbord-raam.jpg" width="1242" height="2208" alt="Een welkomstbord met bloemen bij een raam" loading="lazy">
+      <img src="fotos/werk/welkomstbord-bruiloft.jpg" width="1500" height="2000" alt="Een groen welkomstbord voor een bruiloft op een ezel" loading="lazy">
+    </figure>
+  </header>
+
+  <main id="inhoud">
+
+    <section class="offer wrap" aria-labelledby="opties-title">
+      <div class="offer__intro">
+        <h2 class="head" id="opties-title" data-reveal>Wat ik maak</h2>
+        <p data-reveal style="--i:1">Van een cadeau met naam tot items voor al je gasten, in de stijl van je event.</p>
+      </div>
+      <ul class="menu" style="margin-top:64px">
+        <li data-reveal style="--i:0"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gift"/></svg></span><div><p class="menu__row"><span>Cadeaus met naam</span></p><p>Een persoonlijk cadeau, zoals een kist of doos met naam en leeftijd.</p></div></li>
+        <li data-reveal style="--i:1"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-team"/></svg></span><div><p class="menu__row"><span>Items voor gasten</span></p><p>Bedankjes en aandenkens die je gasten mee naar huis nemen.</p></div></li>
+        <li data-reveal style="--i:0"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-easel"/></svg></span><div><p class="menu__row"><span>Bij je welkomstbord</span></p><p>Items in dezelfde stijl als je welkomstbord, zodat alles klopt.</p></div></li>
+        <li data-reveal style="--i:1"><span class="menu__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-needle"/></svg></span><div><p class="menu__row"><span>Life events</span></p><p>Een geboorte, een eerste verjaardag of een afscheid: iets om te bewaren.</p></div></li>
+      </ul>
+    </section>
+
+    <section class="info wrap" aria-labelledby="weten-title">
+      <h2 class="head" id="weten-title" data-reveal>Goed om te weten</h2>
+      <dl data-reveal style="--i:1">
+        <div><dt>Prijs</dt><dd>Op aanvraag</dd></div>
+        <div><dt>Je kiest</dt><dd>Item, tekst en stijl</dd></div>
+        <div><dt>Aantallen</dt><dd>Eén stuk of voor alle gasten</dd></div>
+        <div><dt>Stijl</dt><dd>Afgestemd op je event</dd></div>
+      </dl>
+    </section>
+
+    <section class="examples" id="voorbeelden" aria-labelledby="voorbeelden-title">
+      <div class="work__head wrap">
+        <h2 class="head" id="voorbeelden-title" data-reveal>Voorbeelden</h2>
+        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto om hem groot te bekijken.</p>
+      </div>
+      <div class="tiles">
+        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: een houten kist met de naam nathaniel en 2 jaar"><img src="fotos/werk/kist-nathaniel.jpg" width="1600" height="1200" alt="Een houten kist met de naam Nathaniel en 2 jaar" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <div class="tile tile--a" data-reveal style="--i:1"><span class="tile__word">Gasten</span><span class="tile__cap">Voor je event</span></div>
+        <figure class="tile tile--photo" data-reveal style="--i:1"><button type="button" aria-label="Bekijk groot: een welkomstbord met bloemen bij een raam"><img src="fotos/werk/welkomstbord-raam.jpg" width="1242" height="2208" alt="Een welkomstbord met bloemen bij een raam" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: een groen welkomstbord voor een bruiloft op een ezel"><img src="fotos/werk/welkomstbord-bruiloft.jpg" width="1500" height="2000" alt="Een groen welkomstbord voor een bruiloft op een ezel" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+      </div>
+      <dialog class="lightbox" id="lightbox" aria-label="Foto groot bekijken">
+        <button class="button button--light lightbox__close" type="button" data-close>Sluiten</button>
+        <img src="" alt="">
+        <p></p>
+      </dialog>
+    </section>
+
+    <section class="faq wrap" aria-labelledby="vragen-title">
+      <h2 class="head" id="vragen-title" data-reveal>Veelgestelde vragen</h2>
+      <div class="faq__list">
+        <details data-reveal style="--i:0" open><summary>Kan ik items voor al mijn gasten bestellen?</summary><p>Ja, dat kan. Laat weten hoeveel gasten je verwacht, dan maak ik een voorstel.</p></details>
+        <details data-reveal style="--i:1"><summary>Kunnen de items passen bij mijn welkomstbord?</summary><p>Zeker. Ik stem de kleuren en de letter af, zodat alles één geheel wordt.</p></details>
+        <details data-reveal style="--i:2"><summary>Wat kost het?</summary><p>Dat hangt af van het item en het aantal. Je krijgt altijd eerst een offerte.</p></details>
+      </div>
+    </section>
+
+    <section class="others wrap" aria-labelledby="meer-title">
+      <h2 class="head" id="meer-title" data-reveal>Meer diensten</h2>
+      <ul>
+        <li data-reveal style="--i:0"><a href="kleding-en-textiel.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-shirt"/></svg></span><span class="others__name">Kleding &amp; textiel</span><span class="others__price">vanaf € 15</span></a></li>
+        <li data-reveal style="--i:1"><a href="babykleding.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-romper"/></svg></span><span class="others__name">Babykleding</span><span class="others__price">vanaf € 20</span></a></li>
+        <li data-reveal style="--i:0"><a href="op-aanvraag.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-needle"/></svg></span><span class="others__name">Op aanvraag</span><span class="others__price">prijs op aanvraag</span></a></li>
+        <li data-reveal style="--i:1"><a href="welkomstborden.html"><span class="others__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-easel"/></svg></span><span class="others__name">Welkomstborden</span><span class="others__price">vanaf € 55</span></a></li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="coupon" data-reveal>
+        <div class="coupon__left">
+          <h2 id="contact-title">Vertel me je idee</h2>
+          <p>Je aanvraag voor event items: vertel wat je zoekt en voor welke gelegenheid. Je hoort snel van me. Liever direct mailen? <a class="link" href="mailto:info@beyond-dreams.nl">info@beyond-dreams.nl</a></p>
+        </div>
+        <form id="contact-form" action="mailto:info@beyond-dreams.nl" method="post" enctype="text/plain" data-service="Event items">
+          <label class="sr-only" for="c-name">Naam</label>
+          <input class="field" id="c-name" name="naam" type="text" placeholder="Naam" autocomplete="name" required>
+          <label class="sr-only" for="c-mail">E-mail</label>
+          <input class="field" id="c-mail" name="email" type="email" placeholder="E-mail" autocomplete="email" required>
+          <label class="sr-only" for="c-phone">Telefoonnummer</label>
+          <input class="field" id="c-phone" name="telefoon" type="tel" placeholder="Telefoonnummer" autocomplete="tel">
+          <label class="sr-only" for="c-idea">Je idee</label>
+          <textarea class="field" id="c-idea" name="idee" placeholder="Vertel kort wat je idee is en voor welke gelegenheid het bedoeld is"></textarea>
+          <button class="coupon__submit" type="submit">Verstuur aanvraag</button>
+          <p class="coupon__note" id="c-note" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__mark" aria-hidden="true" data-reveal>
+      <span class="big-moon"></span>
+      <p>Beyond Dreams</p>
+    </div>
+    <div class="footer__cols">
+      <ul>
+        <li>Pagina's</li>
+        <li><a class="link" href="index.html">Home</a></li>
+        <li><a class="link" href="kleding-en-textiel.html">Kleding &amp; textiel</a></li>
+        <li><a class="link" href="babykleding.html">Babykleding</a></li>
+        <li><a class="link" href="op-aanvraag.html">Op aanvraag</a></li>
+        <li><a class="link" href="welkomstborden.html">Welkomstborden</a></li>
+        <li><a class="link" href="event-items.html">Event items</a></li>
+        <li><a class="link" href="index.html#reviews">Reviews</a></li>
+        <li><a class="link" href="index.html#contact">Contact</a></li>
+      </ul>
+      <ul>
+        <li>Voor wie</li>
+        <li><a class="link" href="index.html">Particulier</a></li>
+        <li><a class="link" href="index.html?voor=zakelijk">Zakelijk</a></li>
+      </ul>
+      <ul>
+        <li>Contact</li>
+        <li><a class="link" href="mailto:info@beyond-dreams.nl">info@beyond-dreams.nl</a></li>
+        <li><a class="link" href="https://instagram.com/beyonddreams._" rel="noopener">Instagram</a></li>
+      </ul>
+      <ul class="footer__wide">
+        <li>Gegevens</li>
+        <li>Gevestigd in Zoetermeer</li>
+        <li>KVK 89466535</li>
+        <li>Btw NL004732837B53</li>
+      </ul>
+    </div>
+    <div class="footer__legal">
+      <p>© 2026 Beyond Dreams · Alle rechten voorbehouden</p>
+      <a class="button" href="#contact"><span class="moon-dot" aria-hidden="true"></span>Offerte aanvragen</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

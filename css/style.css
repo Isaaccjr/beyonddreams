@@ -141,7 +141,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .studio__items button { display: block; font-size: clamp(28px, 2.9vw, 44px); line-height: 1.15; letter-spacing: -0.02em; font-weight: 500; color: var(--muted); text-align: left; transition: color 200ms ease, transform 300ms var(--ease-out); }
 .studio__items button:hover { color: var(--accent); transform: translateX(6px); }
 .studio__items button[aria-pressed="true"] { color: var(--ink); font-weight: 600; }
-.studio__items button[aria-pressed="true"]::after { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-left: 0.35em; background: var(--moon); clip-path: url(#moon); }
+.studio__items button[aria-pressed="true"]::after { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-left: 0.35em; background: url("../fotos/logo/maan.png") center / contain no-repeat; }
 .studio__controls { margin-top: 2.5rem; display: grid; gap: 1.4rem; max-width: 30rem; }
 .studio__controls label, .studio__controls legend { display: block; font-size: 16px; font-weight: 500; margin-bottom: 0.45rem; padding: 0; }
 .studio__controls fieldset { border: 0; margin: 0; padding: 0; }
@@ -164,10 +164,10 @@ p { max-width: 62ch; text-wrap: pretty; }
 
 .studio__stage { position: relative; display: grid; place-items: center; aspect-ratio: 1; max-height: 78svh; justify-self: center; width: 100%; }
 /* de borduurring: een houten ring met gespannen stof en het schroefje bovenaan */
-.studio__hoop { position: absolute; inset: 7%; border-radius: 50%; background: #c99d6e; padding: 3.2%; }
+.studio__hoop { position: absolute; inset: 7%; border-radius: 50%; background: var(--brand-indigo); padding: 3.2%; }
 .studio__fabric { display: block; width: 100%; height: 100%; border-radius: 50%; background: var(--disc, var(--lavender)); transition: background-color 400ms ease; }
-.studio__screw { position: absolute; top: -3.5%; left: 50%; width: 9%; height: 7%; margin-left: -4.5%; border-radius: 4px; background: #a8784a; }
-.studio__screw::after { content: ""; position: absolute; top: -45%; left: 50%; width: 46%; height: 55%; margin-left: -23%; border-radius: 3px; background: #8d6239; }
+.studio__screw { position: absolute; top: -3.5%; left: 50%; width: 9%; height: 7%; margin-left: -4.5%; border-radius: 4px; background: #252a85; }
+.studio__screw::after { content: ""; position: absolute; top: -45%; left: 50%; width: 46%; height: 55%; margin-left: -23%; border-radius: 3px; background: #1b1f66; }
 .studio__svg { position: relative; width: 78%; height: auto; overflow: visible; background: none; }
 .studio__svg .item { transition: opacity 300ms ease; }
 .studio__svg .cloth { fill: var(--cloth, #ffffff); transition: fill 300ms ease; }
@@ -193,6 +193,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .cat__head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 40px; }
 .cat__head h3 { font-size: clamp(32px, 3.4vw, 50px); }
 .cat__head span { font-size: 16px; color: var(--muted); }
+.offer__note { margin-top: 64px; font-size: var(--step-lead); line-height: 1.35; max-width: 34ch; }
 .menu { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 64px; }
 .menu li { display: grid; grid-template-columns: 72px 1fr; gap: 20px; align-items: start; }
 .menu__icon { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; background: var(--lavender); color: var(--ink); transition: background-color 250ms ease, color 250ms ease, transform 400ms var(--ease-out); }
@@ -268,7 +269,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .quote { grid-column: 7 / 13; margin-top: 120px; }
 .quote p { font-size: clamp(22px, 2.1vw, 32px); line-height: 1.2; letter-spacing: -0.02em; max-width: 30ch; }
 .quote footer { margin-top: 32px; font-size: 16px; font-weight: 500; display: flex; align-items: center; gap: 0.6rem; }
-.quote footer::before { content: ""; width: 1rem; height: 1rem; background: var(--moon); clip-path: url(#moon); }
+.quote footer::before { content: ""; flex: none; width: 1.1rem; height: 1.25rem; background: url("../fotos/logo/maan.png") center / contain no-repeat; }
 .quote--2 { grid-column: 7 / 11; margin-top: 72px; }
 .quote--2 p { font-size: clamp(20px, 1.7vw, 26px); }
 .reviews__small { grid-column: 11 / 13; grid-row: 4; align-self: end; aspect-ratio: 1; overflow: hidden; clip-path: url(#moon); }
@@ -297,7 +298,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 /* ---------- footer: het merk groot opgebouwd ---------- */
 .footer { background: var(--lavender); color: var(--ink); padding: clamp(3.5rem, 6vw, 6rem) var(--margin) 2rem; }
 .footer__mark { display: flex; align-items: flex-end; gap: clamp(0.5rem, 2vw, 2rem); }
-.footer__mark .big-moon { flex: none; width: clamp(4rem, 12vw, 12rem); aspect-ratio: 1; background: var(--moon); clip-path: url(#moon); transition: background-color 600ms ease; }
+.footer__mark .big-moon { flex: none; width: clamp(4rem, 12vw, 12rem); aspect-ratio: 7 / 8; background: url("../fotos/logo/maan.png") center / contain no-repeat; }
 .footer__mark p { font-size: clamp(3rem, 9.4vw, 11rem); font-weight: 600; letter-spacing: -0.06em; line-height: 0.8; max-width: none; white-space: nowrap; }
 .footer__cols { margin-top: 56px; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); row-gap: 2rem; font-size: 16px; }
 .footer__cols ul { list-style: none; padding: 0; grid-column: span 2; display: grid; gap: 0.4rem; align-content: start; }
@@ -461,6 +462,7 @@ p { max-width: 62ch; text-wrap: pretty; }
 .info h2 { grid-column: 1 / 6; }
 .info dl { grid-column: 7 / 13; display: grid; grid-template-columns: 1fr 1fr; gap: 2rem var(--gutter); padding: var(--pad); border-radius: var(--radius); background: var(--deep); color: var(--deep-ink); }
 .info dt { font-size: 15px; color: inherit; opacity: 0.85; }
+.info dl > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .info dd { margin-top: 0.3rem; font-size: var(--step-lead); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
 
 /* ---------- dienstpagina: veelgestelde vragen ---------- */

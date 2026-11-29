@@ -7,7 +7,7 @@
   <meta name="description" content="Borduurwerk op hoodies, t-shirts en handdoeken. Namen, initialen of eenvoudige ontwerpen, netjes geborduurd in Zoetermeer.">
   <meta name="theme-color" content="#2e33a1">
   <script>
-    // Dienstpagina's zijn voor particulieren; de zakelijke versie volgt later.
+    // Dienstpagina: de modus (particulier of zakelijk) staat vast in data-mode hierboven.
     document.documentElement.classList.add('js');
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,9 +101,9 @@
       </p>
     </div>
     <figure class="hero__photos" aria-label="Kleding &amp; textiel uit het atelier">
-      <img class="is-current" src="fotos/werk/borduren-machine-handen.jpg" width="1440" height="2560" alt="Handen die een stuk stof in de borduurmachine leggen" fetchpriority="high">
-      <img src="fotos/werk/borduren-logo-close-up.jpg" width="1707" height="2560" alt="Close-up van de borduurmachine aan het werk" loading="lazy">
-      <img src="fotos/werk/afwerking-detail.jpg" width="1707" height="2560" alt="Detail van de afwerking van een borduurwerk" loading="lazy">
+      <img class="is-current" src="fotos/atelier/logo-persen.jpg" width="1600" height="1066" alt="Het logo van Beyond Dreams wordt op een wit shirt geperst" fetchpriority="high">
+      <img src="fotos/particulier/kleding/hoodie-naam.jpg" width="1200" height="1600" alt="Een kind in een blauw joggingpak met de naam Nathaniël" loading="lazy">
+      <img src="fotos/atelier/borduren-letter.jpg" width="1066" height="1600" alt="De borduurmachine borduurt een letter op wit textiel" loading="lazy">
     </figure>
   </header>
 
@@ -217,13 +217,29 @@
     <section class="examples" id="voorbeelden" aria-labelledby="voorbeelden-title">
       <div class="work__head wrap">
         <h2 class="head" id="voorbeelden-title" data-reveal>Voorbeelden</h2>
-        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto om hem groot te bekijken.</p>
+        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto en blader door alle 19 foto’s.</p>
       </div>
       <div class="tiles">
-        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: handen die een stuk stof in de borduurmachine leggen"><img src="fotos/werk/borduren-machine-handen.jpg" width="1440" height="2560" alt="Handen die een stuk stof in de borduurmachine leggen" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: een kind in een blauw joggingpak met de naam nathaniël"><img src="fotos/particulier/kleding/hoodie-naam.jpg" width="1200" height="1600" alt="Een kind in een blauw joggingpak met de naam Nathaniël" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
         <div class="tile tile--a" data-reveal style="--i:1"><span class="tile__word">Namen</span><span class="tile__cap">Op kleding en textiel</span></div>
-        <figure class="tile tile--photo" data-reveal style="--i:1"><button type="button" aria-label="Bekijk groot: close-up van de borduurmachine aan het werk"><img src="fotos/werk/borduren-logo-close-up.jpg" width="1707" height="2560" alt="Close-up van de borduurmachine aan het werk" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
-        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: detail van de afwerking van een borduurwerk"><img src="fotos/werk/afwerking-detail.jpg" width="1707" height="2560" alt="Detail van de afwerking van een borduurwerk" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: een wit kindershirt met een grote 2 in de vorm van een weg"><img src="fotos/particulier/kleding/shirt-2.jpg" width="1200" height="1600" alt="Een wit kindershirt met een grote 2 in de vorm van een weg" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:3"><button type="button" aria-label="Bekijk groot: een zwart shirt met vier kleine superhelden"><img src="fotos/particulier/kleding/shirt-helden.jpg" width="1600" height="1200" alt="Een zwart shirt met vier kleine superhelden" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption><span class="tile__more" aria-hidden="true">+16 foto’s</span></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een zwart shirt met een rode 4 als spinnenweb"><img src="fotos/particulier/kleding/shirt-4-web.jpg" width="1200" height="1600" alt="Een zwart shirt met een rode 4 als spinnenweb" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een kind in een wit shirt met opdruk op zijn verjaardag"><img src="fotos/particulier/kleding/shirt-feest.jpg" width="1200" height="1600" alt="Een kind in een wit shirt met opdruk op zijn verjaardag" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een kind in een shirt met een verjaardagsopdruk op de rug"><img src="fotos/particulier/kleding/shirt-rug.jpg" width="738" height="1600" alt="Een kind in een shirt met een verjaardagsopdruk op de rug" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een wit shirt met de tekst beyond dreams"><img src="fotos/atelier/shirt-beyond-dreams.jpg" width="900" height="1600" alt="Een wit shirt met de tekst Beyond Dreams" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een kind in een blauw joggingpak met zijn naam op de borst"><img src="fotos/particulier/kleding/hoodie-naam-2.jpg" width="1200" height="1600" alt="Een kind in een blauw joggingpak met zijn naam op de borst" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een kind in een zwart shirt met een rode 4 op zijn verjaardag"><img src="fotos/particulier/kleding/shirt-4-feest.jpg" width="900" height="1600" alt="Een kind in een zwart shirt met een rode 4 op zijn verjaardag" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: de borduurmachine met gekleurde klossen garen"><img src="fotos/atelier/borduurmachine-garen.jpg" width="1066" height="1600" alt="De borduurmachine met gekleurde klossen garen" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: de naalden van de borduurmachine boven een ingespannen stuk stof"><img src="fotos/atelier/borduurmachine-raam.jpg" width="1066" height="1600" alt="De naalden van de borduurmachine boven een ingespannen stuk stof" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een ontwerp wordt gekozen op het scherm van de borduurmachine"><img src="fotos/atelier/borduurmachine-scherm.jpg" width="900" height="1600" alt="Een ontwerp wordt gekozen op het scherm van de borduurmachine" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: de naalden van de borduurmachine van dichtbij"><img src="fotos/atelier/borduurmachine-naalden.jpg" width="1066" height="1600" alt="De naalden van de borduurmachine van dichtbij" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: klossen garen in alle kleuren op de borduurmachine"><img src="fotos/atelier/garenklossen.jpg" width="1600" height="900" alt="Klossen garen in alle kleuren op de borduurmachine" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: klossen garen in geel, rood en groen"><img src="fotos/atelier/garen.jpg" width="1600" height="1066" alt="Klossen garen in geel, rood en groen" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: stof wordt opgemeten met een meetlint"><img src="fotos/atelier/meetlint-stof.jpg" width="1066" height="1600" alt="Stof wordt opgemeten met een meetlint" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: losse draadjes worden netjes weggeknipt"><img src="fotos/atelier/draad-knippen.jpg" width="1280" height="1600" alt="Losse draadjes worden netjes weggeknipt" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: de borduurmachine borduurt een letter op wit textiel"><img src="fotos/atelier/borduren-letter.jpg" width="1066" height="1600" alt="De borduurmachine borduurt een letter op wit textiel" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een geborduurd item netjes verpakt met een kaartje"><img src="fotos/atelier/verpakt.jpg" width="1600" height="1066" alt="Een geborduurd item netjes verpakt met een kaartje" loading="lazy"></button><figcaption>Kleding &amp; textiel</figcaption></figure>
       </div>
       <dialog class="lightbox" id="lightbox" aria-label="Foto groot bekijken">
         <button class="button button--light lightbox__close" type="button" data-close>Sluiten</button>
@@ -288,6 +304,9 @@
         <li><a class="link" href="op-aanvraag.html">Op aanvraag</a></li>
         <li><a class="link" href="welkomstborden.html">Welkomstborden</a></li>
         <li><a class="link" href="event-items.html">Event items</a></li>
+        <li><a class="link" href="bedrijfskleding.html">Bedrijfskleding</a></li>
+        <li><a class="link" href="grafisch-ontwerp.html">Grafisch ontwerp</a></li>
+        <li><a class="link" href="event-items-zakelijk.html">Zakelijke event items</a></li>
         <li><a class="link" href="index.html#reviews">Reviews</a></li>
         <li><a class="link" href="index.html#contact">Contact</a></li>
       </ul>

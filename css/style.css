@@ -235,6 +235,21 @@ p { max-width: 62ch; text-wrap: pretty; }
 .tile--photo button { position: absolute; inset: 0; width: 100%; height: 100%; cursor: zoom-in; }
 .tile--photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 900ms var(--ease-soft); }
 .tile--photo:hover img { transform: scale(1.05); }
+.work__more { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 28px; }
+.work__more span { font-size: 15px; font-weight: 500; margin-right: 6px; }
+.work__chip { display: inline-flex; align-items: center; padding: 0.55rem 1.1rem; border-radius: 999px; background: var(--surface); color: var(--ink); font-size: 15px; font-weight: 500; text-decoration: none; transition: background-color 200ms ease, color 200ms ease; }
+.work__chip:hover, .work__chip:focus-visible { background: var(--ink); color: var(--bg); }
+.lightbox__nav { position: fixed; top: 50%; translate: 0 -50%; width: 3rem; height: 3rem; border-radius: 50%; background: var(--bg); color: var(--ink); font-size: 1.4rem; line-height: 1; display: grid; place-items: center; cursor: pointer; }
+.lightbox__nav--prev { left: max(1rem, calc(50vw - min(46vw, 450px) - 4rem)); }
+.lightbox__nav--next { right: max(1rem, calc(50vw - min(46vw, 450px) - 4rem)); }
+.lightbox__count { display: block; margin-top: 0.25rem; opacity: 0.7; font-size: 14px; }
+.tile--fit { background: #ffffff; }
+.tile[hidden] { display: none; }
+.tile__more { position: absolute; top: 12px; right: 12px; padding: 0.3rem 0.85rem; border-radius: 999px; background: var(--deep); color: var(--deep-ink); font-size: 15px; font-weight: 600; pointer-events: none; }
+.lightbox img { opacity: 0; transition: opacity 250ms ease; }
+.lightbox img.is-shown { opacity: 1; }
+@media (max-width: 700px) { .lightbox__nav { top: auto; bottom: 1rem; translate: none; } .lightbox__nav--prev { left: calc(50% - 3.5rem); } .lightbox__nav--next { right: calc(50% - 3.5rem); } dialog.lightbox img { max-height: 72svh; } }
+.tile--fit img { object-fit: contain; padding: 8%; }
 .tile--photo figcaption { left: 12px; right: auto; bottom: 12px; background: var(--bg); color: var(--ink); padding: 0.3rem 0.85rem; border-radius: 999px; pointer-events: none; }
 .tile--a { --t: var(--deep); --ti: var(--deep-ink); }
 .tile--b { --t: var(--lavender); --ti: var(--ink); }

@@ -7,7 +7,7 @@
   <meta name="description" content="Gepersonaliseerde items voor gasten of als blijvende herinnering, voor events, life events en andere bijzondere momenten.">
   <meta name="theme-color" content="#2e33a1">
   <script>
-    // Dienstpagina's zijn voor particulieren; de zakelijke versie volgt later.
+    // Dienstpagina: de modus (particulier of zakelijk) staat vast in data-mode hierboven.
     document.documentElement.classList.add('js');
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,9 +101,9 @@
       </p>
     </div>
     <figure class="hero__photos" aria-label="Event items uit het atelier">
-      <img class="is-current" src="fotos/werk/kist-nathaniel.jpg" width="1600" height="1200" alt="Een houten kist met de naam Nathaniel en 2 jaar" fetchpriority="high">
-      <img src="fotos/werk/welkomstbord-raam.jpg" width="1242" height="2208" alt="Een welkomstbord met bloemen bij een raam" loading="lazy">
-      <img src="fotos/werk/welkomstbord-bruiloft.jpg" width="1500" height="2000" alt="Een groen welkomstbord voor een bruiloft op een ezel" loading="lazy">
+      <img class="is-current" src="fotos/particulier/event-items/high-tea.jpg" width="1086" height="1448" alt="Een gedekte tafel met gepersonaliseerde items voor een babyshower" fetchpriority="high">
+      <img src="fotos/particulier/event-items/mokken.jpg" width="1600" height="1200" alt="Twee mokken met de tekst de liefste Adjie" loading="lazy">
+      <img src="fotos/particulier/event-items/kerstmutsen.jpg" width="1200" height="1600" alt="Kerstmutsen met de namen Shanin en Jaya" loading="lazy">
     </figure>
   </header>
 
@@ -136,13 +136,25 @@
     <section class="examples" id="voorbeelden" aria-labelledby="voorbeelden-title">
       <div class="work__head wrap">
         <h2 class="head" id="voorbeelden-title" data-reveal>Voorbeelden</h2>
-        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto om hem groot te bekijken.</p>
+        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto en blader door alle 15 foto’s.</p>
       </div>
       <div class="tiles">
-        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: een houten kist met de naam nathaniel en 2 jaar"><img src="fotos/werk/kist-nathaniel.jpg" width="1600" height="1200" alt="Een houten kist met de naam Nathaniel en 2 jaar" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: een gedekte tafel met gepersonaliseerde items voor een babyshower"><img src="fotos/particulier/event-items/high-tea.jpg" width="1086" height="1448" alt="Een gedekte tafel met gepersonaliseerde items voor een babyshower" loading="lazy"></button><figcaption>Event items</figcaption></figure>
         <div class="tile tile--a" data-reveal style="--i:1"><span class="tile__word">Gasten</span><span class="tile__cap">Voor je event</span></div>
-        <figure class="tile tile--photo" data-reveal style="--i:1"><button type="button" aria-label="Bekijk groot: een welkomstbord met bloemen bij een raam"><img src="fotos/werk/welkomstbord-raam.jpg" width="1242" height="2208" alt="Een welkomstbord met bloemen bij een raam" loading="lazy"></button><figcaption>Event items</figcaption></figure>
-        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: een groen welkomstbord voor een bruiloft op een ezel"><img src="fotos/werk/welkomstbord-bruiloft.jpg" width="1500" height="2000" alt="Een groen welkomstbord voor een bruiloft op een ezel" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: kerstmutsen met de namen shanin en jaya"><img src="fotos/particulier/event-items/kerstmutsen.jpg" width="1200" height="1600" alt="Kerstmutsen met de namen Shanin en Jaya" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:3"><button type="button" aria-label="Bekijk groot: twee mokken met de tekst de liefste adjie"><img src="fotos/particulier/event-items/mokken.jpg" width="1600" height="1200" alt="Twee mokken met de tekst de liefste Adjie" loading="lazy"></button><figcaption>Event items</figcaption><span class="tile__more" aria-hidden="true">+12 foto’s</span></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: bruiloftssjaals met de namen kiran en kishan"><img src="fotos/particulier/event-items/bruiloft-sjaals.jpg" width="1179" height="1168" alt="Bruiloftssjaals met de namen Kiran en Kishan" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: bedankjes voor gasten in een doos met witte bloemen"><img src="fotos/particulier/event-items/bedankjes-bloemen.jpg" width="1200" height="1600" alt="Bedankjes voor gasten in een doos met witte bloemen" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een lila tas met de tekst 80’s babe"><img src="fotos/particulier/event-items/tas-80s.jpg" width="900" height="1600" alt="Een lila tas met de tekst 80’s Babe" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: traktaties en een kist met de naam nathaniel en 2 jaar"><img src="fotos/particulier/event-items/traktatie-nathaniel.jpg" width="1600" height="1200" alt="Traktaties en een kist met de naam Nathaniel en 2 jaar" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een rij bedankjes voor gasten met witte bloemen"><img src="fotos/particulier/event-items/bedankjes-rij.jpg" width="1600" height="600" alt="Een rij bedankjes voor gasten met witte bloemen" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: kerstballen met een eigen foto"><img src="fotos/particulier/event-items/kerstballen-foto.jpg" width="1200" height="1600" alt="Kerstballen met een eigen foto" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een telefoonhoesje met een eigen foto"><img src="fotos/particulier/event-items/telefoonhoesje.jpg" width="1200" height="1600" alt="Een telefoonhoesje met een eigen foto" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: onderzetters met een eigen ontwerp"><img src="fotos/particulier/event-items/onderzetters.jpg" width="1200" height="1600" alt="Onderzetters met een eigen ontwerp" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een hartvormig item met een eigen foto"><img src="fotos/particulier/event-items/hart-foto.jpg" width="900" height="1600" alt="Een hartvormig item met een eigen foto" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een kist met traktaties en de naam nathaniel"><img src="fotos/particulier/event-items/kist-voorkant.jpg" width="1600" height="1200" alt="Een kist met traktaties en de naam Nathaniel" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een mok wordt in het atelier klaargemaakt"><img src="fotos/atelier/mok-knippen.jpg" width="1600" height="1066" alt="Een mok wordt in het atelier klaargemaakt" loading="lazy"></button><figcaption>Event items</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een mok gaat de oven in"><img src="fotos/atelier/mok-oven.jpg" width="1600" height="1066" alt="Een mok gaat de oven in" loading="lazy"></button><figcaption>Event items</figcaption></figure>
       </div>
       <dialog class="lightbox" id="lightbox" aria-label="Foto groot bekijken">
         <button class="button button--light lightbox__close" type="button" data-close>Sluiten</button>
@@ -206,6 +218,9 @@
         <li><a class="link" href="op-aanvraag.html">Op aanvraag</a></li>
         <li><a class="link" href="welkomstborden.html">Welkomstborden</a></li>
         <li><a class="link" href="event-items.html">Event items</a></li>
+        <li><a class="link" href="bedrijfskleding.html">Bedrijfskleding</a></li>
+        <li><a class="link" href="grafisch-ontwerp.html">Grafisch ontwerp</a></li>
+        <li><a class="link" href="event-items-zakelijk.html">Zakelijke event items</a></li>
         <li><a class="link" href="index.html#reviews">Reviews</a></li>
         <li><a class="link" href="index.html#contact">Contact</a></li>
       </ul>

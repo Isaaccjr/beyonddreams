@@ -7,7 +7,7 @@
   <meta name="description" content="Ook andere textielsoorten zijn mogelijk. Lever je eigen item aan voor borduurwerk op maat, dan kijken we samen wat er kan.">
   <meta name="theme-color" content="#2e33a1">
   <script>
-    // Dienstpagina's zijn voor particulieren; de zakelijke versie volgt later.
+    // Dienstpagina: de modus (particulier of zakelijk) staat vast in data-mode hierboven.
     document.documentElement.classList.add('js');
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -101,9 +101,9 @@
       </p>
     </div>
     <figure class="hero__photos" aria-label="Op aanvraag uit het atelier">
-      <img class="is-current" src="fotos/werk/borduurmachine.jpg" width="1707" height="2560" alt="De borduurmachine in het atelier" fetchpriority="high">
-      <img src="fotos/werk/penselen-hand.jpg" width="1920" height="2400" alt="Een hand in een handschoen met penselen" loading="lazy">
-      <img src="fotos/werk/afwerking-detail.jpg" width="1707" height="2560" alt="Detail van de afwerking van een borduurwerk" loading="lazy">
+      <img class="is-current" src="fotos/atelier/mok-hittepistool.jpg" width="1066" height="1600" alt="Een mok wordt in het atelier afgewerkt met een hittepistool" fetchpriority="high">
+      <img src="fotos/particulier/overig/flesjes-logo.jpg" width="1200" height="1600" alt="Kleine flesjes met een gepersonaliseerd etiket" loading="lazy">
+      <img src="fotos/atelier/schilderen.jpg" width="1280" height="1600" alt="Een kwast met witte verf op een gekleurd werkstuk" loading="lazy">
     </figure>
   </header>
 
@@ -135,13 +135,25 @@
     <section class="examples" id="voorbeelden" aria-labelledby="voorbeelden-title">
       <div class="work__head wrap">
         <h2 class="head" id="voorbeelden-title" data-reveal>Voorbeelden</h2>
-        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto om hem groot te bekijken.</p>
+        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto en blader door alle 15 foto’s.</p>
       </div>
       <div class="tiles">
-        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: de borduurmachine in het atelier"><img src="fotos/werk/borduurmachine.jpg" width="1707" height="2560" alt="De borduurmachine in het atelier" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:0"><button type="button" aria-label="Bekijk groot: een mok wordt in het atelier afgewerkt met een hittepistool"><img src="fotos/atelier/mok-hittepistool.jpg" width="1066" height="1600" alt="Een mok wordt in het atelier afgewerkt met een hittepistool" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
         <div class="tile tile--a" data-reveal style="--i:1"><span class="tile__word">Op maat</span><span class="tile__cap">Jouw idee</span></div>
-        <figure class="tile tile--photo" data-reveal style="--i:1"><button type="button" aria-label="Bekijk groot: een hand in een handschoen met penselen"><img src="fotos/werk/penselen-hand.jpg" width="1920" height="2400" alt="Een hand in een handschoen met penselen" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
-        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: detail van de afwerking van een borduurwerk"><img src="fotos/werk/afwerking-detail.jpg" width="1707" height="2560" alt="Detail van de afwerking van een borduurwerk" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:2"><button type="button" aria-label="Bekijk groot: kleine flesjes met een gepersonaliseerd etiket"><img src="fotos/particulier/overig/flesjes-logo.jpg" width="1200" height="1600" alt="Kleine flesjes met een gepersonaliseerd etiket" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" data-reveal style="--i:3"><button type="button" aria-label="Bekijk groot: een mok wordt opgemeten met een meetlint"><img src="fotos/atelier/mok-meten.jpg" width="1280" height="1600" alt="Een mok wordt opgemeten met een meetlint" loading="lazy"></button><figcaption>Op aanvraag</figcaption><span class="tile__more" aria-hidden="true">+12 foto’s</span></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: gepersonaliseerde flesjes tussen bloemen"><img src="fotos/particulier/overig/flesjes-bloemen.jpg" width="900" height="1600" alt="Gepersonaliseerde flesjes tussen bloemen" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: de naalden van de borduurmachine boven een ingespannen stuk stof"><img src="fotos/atelier/borduurmachine-raam.jpg" width="1066" height="1600" alt="De naalden van de borduurmachine boven een ingespannen stuk stof" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een kwast met witte verf op een gekleurd werkstuk"><img src="fotos/atelier/schilderen.jpg" width="1280" height="1600" alt="Een kwast met witte verf op een gekleurd werkstuk" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een hand in een handschoen met penselen"><img src="fotos/atelier/penselen.jpg" width="1280" height="1600" alt="Een hand in een handschoen met penselen" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: twee flesjes met een gepersonaliseerd etiket"><img src="fotos/particulier/overig/flesjes-twee.jpg" width="900" height="1600" alt="Twee flesjes met een gepersonaliseerd etiket" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een groepje flesjes met etiket op een roze ondergrond"><img src="fotos/particulier/overig/flesjes-roze.jpg" width="1200" height="1600" alt="Een groepje flesjes met etiket op een roze ondergrond" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een roller met verf op een blauw werkblad"><img src="fotos/atelier/roller-verf.jpg" width="1280" height="1600" alt="Een roller met verf op een blauw werkblad" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een hand in een handschoen rolt verf uit"><img src="fotos/atelier/roller-handschoen.jpg" width="1280" height="1600" alt="Een hand in een handschoen rolt verf uit" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een kwast in witte verf"><img src="fotos/atelier/kwast-wit.jpg" width="1280" height="1600" alt="Een kwast in witte verf" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: verf druppelt van een kwast in een emmer"><img src="fotos/atelier/verfemmer.jpg" width="1280" height="1600" alt="Verf druppelt van een kwast in een emmer" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: een spons op een blauw verlicht werkstuk"><img src="fotos/atelier/spons-blauw.jpg" width="1280" height="1600" alt="Een spons op een blauw verlicht werkstuk" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
+        <figure class="tile tile--photo" hidden><button type="button" aria-label="Bekijk groot: penselen voor een gezicht, in zwart-wit"><img src="fotos/atelier/penselen-silhouet.jpg" width="1280" height="1600" alt="Penselen voor een gezicht, in zwart-wit" loading="lazy"></button><figcaption>Op aanvraag</figcaption></figure>
       </div>
       <dialog class="lightbox" id="lightbox" aria-label="Foto groot bekijken">
         <button class="button button--light lightbox__close" type="button" data-close>Sluiten</button>
@@ -205,6 +217,9 @@
         <li><a class="link" href="op-aanvraag.html">Op aanvraag</a></li>
         <li><a class="link" href="welkomstborden.html">Welkomstborden</a></li>
         <li><a class="link" href="event-items.html">Event items</a></li>
+        <li><a class="link" href="bedrijfskleding.html">Bedrijfskleding</a></li>
+        <li><a class="link" href="grafisch-ontwerp.html">Grafisch ontwerp</a></li>
+        <li><a class="link" href="event-items-zakelijk.html">Zakelijke event items</a></li>
         <li><a class="link" href="index.html#reviews">Reviews</a></li>
         <li><a class="link" href="index.html#contact">Contact</a></li>
       </ul>

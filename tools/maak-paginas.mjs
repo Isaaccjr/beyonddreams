@@ -1,6 +1,8 @@
 // Maakt de dienstpagina's van Beyond Dreams en houdt het menu op alle pagina's gelijk.
 // Gebruik: node tools/maak-paginas.mjs
 // Pas teksten, prijzen en foto's aan in DIENSTEN hieronder en draai het script opnieuw.
+// Foto's: 'fotos' wisselen bovenaan de pagina, 'voorbeelden' zijn de tegels onder Voorbeelden.
+// Het pad begint in de map fotos/, bijvoorbeeld 'particulier/baby/mutsje-naam.jpg'.
 // Het pictogram-sprite en de studio worden uit index.html gehaald, zodat alles gelijk blijft.
 
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -19,9 +21,30 @@ const DIENSTEN = [
     lead: 'Borduurwerk op hoodies, t-shirts en handdoeken. Namen, initialen of eenvoudige ontwerpen, netjes geborduurd in Zoetermeer.',
     kort: 'Borduurwerk op hoodies, t-shirts en handdoeken. Namen, initialen of eenvoudige ontwerpen.',
     fotos: [
-      ['borduren-machine-handen.jpg', 1440, 2560, 'Handen die een stuk stof in de borduurmachine leggen'],
-      ['borduren-logo-close-up.jpg', 1707, 2560, 'Close-up van de borduurmachine aan het werk'],
-      ['afwerking-detail.jpg', 1707, 2560, 'Detail van de afwerking van een borduurwerk'],
+      ['atelier/logo-persen.jpg', 1600, 1066, 'Het logo van Beyond Dreams wordt op een wit shirt geperst'],
+      ['particulier/kleding/hoodie-naam.jpg', 1200, 1600, 'Een kind in een blauw joggingpak met de naam Nathaniël'],
+      ['atelier/borduren-letter.jpg', 1066, 1600, 'De borduurmachine borduurt een letter op wit textiel'],
+    ],
+    voorbeelden: [
+      ['particulier/kleding/hoodie-naam.jpg', 1200, 1600, 'Een kind in een blauw joggingpak met de naam Nathaniël'],
+      ['particulier/kleding/shirt-2.jpg', 1200, 1600, 'Een wit kindershirt met een grote 2 in de vorm van een weg'],
+      ['particulier/kleding/shirt-helden.jpg', 1600, 1200, 'Een zwart shirt met vier kleine superhelden'],
+      ['particulier/kleding/shirt-4-web.jpg', 1200, 1600, 'Een zwart shirt met een rode 4 als spinnenweb'],
+      ['particulier/kleding/shirt-feest.jpg', 1200, 1600, 'Een kind in een wit shirt met opdruk op zijn verjaardag'],
+      ['particulier/kleding/shirt-rug.jpg', 738, 1600, 'Een kind in een shirt met een verjaardagsopdruk op de rug'],
+      ['atelier/shirt-beyond-dreams.jpg', 900, 1600, 'Een wit shirt met de tekst Beyond Dreams'],
+      ['particulier/kleding/hoodie-naam-2.jpg', 'Een kind in een blauw joggingpak met zijn naam op de borst'],
+      ['particulier/kleding/shirt-4-feest.jpg', 'Een kind in een zwart shirt met een rode 4 op zijn verjaardag'],
+      ['atelier/borduurmachine-garen.jpg', 'De borduurmachine met gekleurde klossen garen'],
+      ['atelier/borduurmachine-raam.jpg', 'De naalden van de borduurmachine boven een ingespannen stuk stof'],
+      ['atelier/borduurmachine-scherm.jpg', 'Een ontwerp wordt gekozen op het scherm van de borduurmachine'],
+      ['atelier/borduurmachine-naalden.jpg', 'De naalden van de borduurmachine van dichtbij'],
+      ['atelier/garenklossen.jpg', 'Klossen garen in alle kleuren op de borduurmachine'],
+      ['atelier/garen.jpg', 'Klossen garen in geel, rood en groen'],
+      ['atelier/meetlint-stof.jpg', 'Stof wordt opgemeten met een meetlint'],
+      ['atelier/draad-knippen.jpg', 'Losse draadjes worden netjes weggeknipt'],
+      ['atelier/borduren-letter.jpg', 'De borduurmachine borduurt een letter op wit textiel'],
+      ['atelier/verpakt.jpg', 'Een geborduurd item netjes verpakt met een kaartje'],
     ],
     studio: 'hoodie',
     opties: {
@@ -50,9 +73,30 @@ const DIENSTEN = [
     lead: 'Gepersonaliseerd borduurwerk voor babykleding. Subtiel, persoonlijk en op maat gemaakt, als kraamcadeau of voor je eigen kleintje.',
     kort: 'Gepersonaliseerd borduurwerk voor babykleding. Subtiel, persoonlijk en op maat gemaakt.',
     fotos: [
-      ['meetlint.jpg', 1707, 2560, 'Een meetlint op zacht wit textiel'],
-      ['borduurmachine.jpg', 1707, 2560, 'De borduurmachine in het atelier'],
-      ['kist-nathaniel.jpg', 1600, 1200, 'Een houten kist met de naam Nathaniel en 2 jaar'],
+      ['particulier/baby/mutsje-naam.jpg', 1200, 1600, 'Een wit babymutsje met de naam Rishma'],
+      ['particulier/baby/satijn-naam.jpg', 1200, 1600, 'Een satijnen doek met de namen Genelia en Inaaya in roze garen'],
+      ['particulier/baby/set-deken.jpg', 1200, 1600, 'Een babyset en een dekentje met de naam Yara Medina Rania'],
+    ],
+    voorbeelden: [
+      ['particulier/baby/mutsje-naam.jpg', 1200, 1600, 'Een wit babymutsje met de naam Rishma'],
+      ['particulier/baby/satijn-naam.jpg', 1200, 1600, 'Een satijnen doek met de namen Genelia en Inaaya in roze garen'],
+      ['particulier/baby/set-deken.jpg', 1200, 1600, 'Een babyset en een dekentje met de naam Yara Medina Rania'],
+      ['particulier/baby/romper-zusje.jpg', 900, 1600, 'Een romper met de tekst ik ben het kleine zusje van Ivan'],
+      ['particulier/baby/olifant-initialen.jpg', 1180, 1411, 'Een gebreide knuffelolifant met initialen op de oren'],
+      ['particulier/baby/geboorte-romper.jpg', 1600, 1274, 'Een romper met naam, geboortedatum, tijd en gewicht'],
+      ['particulier/baby/slabbetje.jpg', 1200, 1600, 'Een blauw slabbetje met tekst en een beertje'],
+      ['particulier/baby/romper-groen.jpg', 1600, 1200, 'Een groene romper met een naam in sierlijke letters'],
+      ['particulier/baby/kraamcadeau-mand.jpg', 1200, 1600, 'Een kraamcadeau in een mand met gepersonaliseerde babykleding'],
+      ['particulier/baby/luchtballon.jpg', 900, 1600, 'Een luchtballon van ballen met een beer en babycadeaus'],
+      ['particulier/baby/trein-naam.jpg', 1086, 1448, 'Een houten treintje met de naam Elara en haar geboortegegevens'],
+      ['particulier/baby/rompers-set.jpg', 'Een set rompers met namen en teksten'],
+      ['particulier/baby/kledingrek.jpg', 'Een klein kledingrek met gepersonaliseerde babyspulletjes'],
+      ['particulier/baby/romper-roze.jpg', 'Een roze romper met een naam in wit garen'],
+      ['particulier/baby/romper-wekker.jpg', 'Een bruine romper met de tekst world’s most expensive alarm clock'],
+      ['particulier/baby/romper-babygirl.jpg', 'Een witte romper met de tekst Kaka & Kaki’s babygirl'],
+      ['particulier/baby/romper-vader.jpg', 'Een romper met de tekst ik lijk op mijn vader'],
+      ['particulier/baby/slab-feyenoord.jpg', 'Een slabbetje met een Feyenoord-tekst en logo'],
+      ['particulier/baby/bord-tekening.jpg', 'Een glazen bord met een lijntekening van een slapende baby'],
     ],
     studio: 'romper',
     opties: {
@@ -81,9 +125,26 @@ const DIENSTEN = [
     lead: 'Ook andere textielsoorten zijn mogelijk. Lever je eigen item aan voor borduurwerk op maat, dan kijken we samen wat er kan.',
     kort: 'Ook andere textielsoorten zijn mogelijk. Lever je eigen item aan voor borduurwerk op maat.',
     fotos: [
-      ['borduurmachine.jpg', 1707, 2560, 'De borduurmachine in het atelier'],
-      ['penselen-hand.jpg', 1920, 2400, 'Een hand in een handschoen met penselen'],
-      ['afwerking-detail.jpg', 1707, 2560, 'Detail van de afwerking van een borduurwerk'],
+      ['atelier/mok-hittepistool.jpg', 1066, 1600, 'Een mok wordt in het atelier afgewerkt met een hittepistool'],
+      ['particulier/overig/flesjes-logo.jpg', 1200, 1600, 'Kleine flesjes met een gepersonaliseerd etiket'],
+      ['atelier/schilderen.jpg', 1280, 1600, 'Een kwast met witte verf op een gekleurd werkstuk'],
+    ],
+    voorbeelden: [
+      ['atelier/mok-hittepistool.jpg', 1066, 1600, 'Een mok wordt in het atelier afgewerkt met een hittepistool'],
+      ['particulier/overig/flesjes-logo.jpg', 1200, 1600, 'Kleine flesjes met een gepersonaliseerd etiket'],
+      ['atelier/mok-meten.jpg', 1280, 1600, 'Een mok wordt opgemeten met een meetlint'],
+      ['particulier/overig/flesjes-bloemen.jpg', 900, 1600, 'Gepersonaliseerde flesjes tussen bloemen'],
+      ['atelier/borduurmachine-raam.jpg', 1066, 1600, 'De naalden van de borduurmachine boven een ingespannen stuk stof'],
+      ['atelier/schilderen.jpg', 1280, 1600, 'Een kwast met witte verf op een gekleurd werkstuk'],
+      ['atelier/penselen.jpg', 1280, 1600, 'Een hand in een handschoen met penselen'],
+      ['particulier/overig/flesjes-twee.jpg', 'Twee flesjes met een gepersonaliseerd etiket'],
+      ['particulier/overig/flesjes-roze.jpg', 'Een groepje flesjes met etiket op een roze ondergrond'],
+      ['atelier/roller-verf.jpg', 'Een roller met verf op een blauw werkblad'],
+      ['atelier/roller-handschoen.jpg', 'Een hand in een handschoen rolt verf uit'],
+      ['atelier/kwast-wit.jpg', 'Een kwast in witte verf'],
+      ['atelier/verfemmer.jpg', 'Verf druppelt van een kwast in een emmer'],
+      ['atelier/spons-blauw.jpg', 'Een spons op een blauw verlicht werkstuk'],
+      ['atelier/penselen-silhouet.jpg', 'Penselen voor een gezicht, in zwart-wit'],
     ],
     studio: null,
     opties: {
@@ -111,9 +172,30 @@ const DIENSTEN = [
     lead: 'Gepersonaliseerde welkomstborden voor bruiloften, verjaardagen en andere gelegenheden. Volledig afgestemd op jouw stijl.',
     kort: 'Gepersonaliseerde welkomstborden voor bruiloften, verjaardagen en andere gelegenheden. Volledig afgestemd op jouw stijl.',
     fotos: [
-      ['welkomstbord-bruiloft.jpg', 1500, 2000, 'Een groen welkomstbord voor een bruiloft op een ezel'],
-      ['welkomstbord-raam.jpg', 1242, 2208, 'Een welkomstbord met bloemen bij een raam'],
-      ['penselen-hand-2.jpg', 1920, 2400, 'Een hand in een handschoen met penselen'],
+      ['particulier/welkomstborden/hello-baby.jpg', 1200, 1312, 'Een doorzichtig welkomstbord voor een babyshower met gouden letters'],
+      ['particulier/welkomstborden/goud-18-jaar.jpg', 1200, 1600, 'Een zwart-goud welkomstbord voor een 18e verjaardag'],
+      ['particulier/welkomstborden/85-jaar-bloemen.jpg', 900, 1600, 'Een roze welkomstbord met bloemen voor een 85e verjaardag'],
+    ],
+    voorbeelden: [
+      ['particulier/welkomstborden/hello-baby.jpg', 1200, 1312, 'Een doorzichtig welkomstbord voor een babyshower met gouden letters'],
+      ['particulier/welkomstborden/bruiloft-lantaarns.jpg', 1200, 1600, 'Een welkomstbord voor een bruiloft met rozen en lantaarns'],
+      ['particulier/welkomstborden/goud-18-jaar.jpg', 1200, 1600, 'Een zwart-goud welkomstbord voor een 18e verjaardag'],
+      ['particulier/welkomstborden/70-jaar.jpg', 1200, 1600, 'Een welkomstbord voor een 70e verjaardag'],
+      ['particulier/welkomstborden/ballonnen-2-jaar.jpg', 1200, 1600, 'Een welkomstbord met auto’s en rode ballonnen voor een 2e verjaardag'],
+      ['particulier/welkomstborden/85-jaar-bloemen.jpg', 900, 1600, 'Een roze welkomstbord met bloemen voor een 85e verjaardag'],
+      ['particulier/welkomstborden/big-reveal.jpg', 1180, 1441, 'Een welkomstbord voor een gender reveal met ballonnen'],
+      ['particulier/welkomstborden/bruiloft-rozen.jpg', 1200, 1600, 'Een doorzichtig bruiloftsbord met rozen en de datum'],
+      ['particulier/welkomstborden/main-event.jpg', 1600, 1200, 'Een welkomstbord met bokshandschoenen voor een 30e verjaardag'],
+      ['particulier/welkomstborden/strik-verjaardag.jpg', 1200, 1600, 'Een welkomstbord met een roze strik voor een verjaardag'],
+      ['werk/welkomstbord-bruiloft.jpg', 1500, 2000, 'Een groen welkomstbord voor een bruiloft op een ezel'],
+      ['particulier/welkomstborden/eerste-verjaardag.jpg', 'Een welkomstbord voor een eerste verjaardag met feeën'],
+      ['particulier/welkomstborden/babyshower-buiten.jpg', 'Een welkomstbord voor een babyshower buiten op het gras'],
+      ['particulier/welkomstborden/lijst-kuzey.jpg', 'Een lijst met de naam Kuzey en sterren'],
+      ['particulier/welkomstborden/welkom-mundan.jpg', 'Een welkomstbord met pauwenveren voor een Mundan'],
+      ['particulier/welkomstborden/mundan-pauw.jpg', 'Een doorzichtig bord met pauwenveren'],
+      ['particulier/welkomstborden/bloemen-paars.jpg', 'Een welkomstbord met paarse bloemen'],
+      ['particulier/welkomstborden/olifantjes.jpg', 'Een welkomstbord met olifantjes'],
+      ['particulier/welkomstborden/ganesha.jpg', 'Een kleurrijk welkomstbord op een houten ezel'],
     ],
     studio: 'board',
     opties: {
@@ -141,9 +223,26 @@ const DIENSTEN = [
     lead: 'Gepersonaliseerde items voor gasten of als blijvende herinnering, voor events, life events en andere bijzondere momenten.',
     kort: 'Gepersonaliseerde items voor gasten of als blijvende herinnering, voor events, life events en andere bijzondere momenten.',
     fotos: [
-      ['kist-nathaniel.jpg', 1600, 1200, 'Een houten kist met de naam Nathaniel en 2 jaar'],
-      ['welkomstbord-raam.jpg', 1242, 2208, 'Een welkomstbord met bloemen bij een raam'],
-      ['welkomstbord-bruiloft.jpg', 1500, 2000, 'Een groen welkomstbord voor een bruiloft op een ezel'],
+      ['particulier/event-items/high-tea.jpg', 1086, 1448, 'Een gedekte tafel met gepersonaliseerde items voor een babyshower'],
+      ['particulier/event-items/mokken.jpg', 1600, 1200, 'Twee mokken met de tekst de liefste Adjie'],
+      ['particulier/event-items/kerstmutsen.jpg', 1200, 1600, 'Kerstmutsen met de namen Shanin en Jaya'],
+    ],
+    voorbeelden: [
+      ['particulier/event-items/high-tea.jpg', 1086, 1448, 'Een gedekte tafel met gepersonaliseerde items voor een babyshower'],
+      ['particulier/event-items/kerstmutsen.jpg', 1200, 1600, 'Kerstmutsen met de namen Shanin en Jaya'],
+      ['particulier/event-items/mokken.jpg', 1600, 1200, 'Twee mokken met de tekst de liefste Adjie'],
+      ['particulier/event-items/bruiloft-sjaals.jpg', 1179, 1168, 'Bruiloftssjaals met de namen Kiran en Kishan'],
+      ['particulier/event-items/bedankjes-bloemen.jpg', 1200, 1600, 'Bedankjes voor gasten in een doos met witte bloemen'],
+      ['particulier/event-items/tas-80s.jpg', 900, 1600, 'Een lila tas met de tekst 80’s Babe'],
+      ['particulier/event-items/traktatie-nathaniel.jpg', 1600, 1200, 'Traktaties en een kist met de naam Nathaniel en 2 jaar'],
+      ['particulier/event-items/bedankjes-rij.jpg', 'Een rij bedankjes voor gasten met witte bloemen'],
+      ['particulier/event-items/kerstballen-foto.jpg', 'Kerstballen met een eigen foto'],
+      ['particulier/event-items/telefoonhoesje.jpg', 'Een telefoonhoesje met een eigen foto'],
+      ['particulier/event-items/onderzetters.jpg', 'Onderzetters met een eigen ontwerp'],
+      ['particulier/event-items/hart-foto.jpg', 'Een hartvormig item met een eigen foto'],
+      ['particulier/event-items/kist-voorkant.jpg', 'Een kist met traktaties en de naam Nathaniel'],
+      ['atelier/mok-knippen.jpg', 'Een mok wordt in het atelier klaargemaakt'],
+      ['atelier/mok-oven.jpg', 'Een mok gaat de oven in'],
     ],
     studio: null,
     opties: {
@@ -164,6 +263,166 @@ const DIENSTEN = [
     ],
     woord: ['Gasten', 'Voor je event'],
   },
+  // ---------- zakelijk ----------
+  // Zakelijke pagina's staan niet in het menu (dat is voor particulieren), maar worden gelinkt vanuit
+  // het zakelijke aanbod op de homepagina. Ze openen in de zakelijke kleuren.
+  {
+    slug: 'bedrijfskleding', voor: 'zakelijk', groep: 'zakelijk', naam: 'Bedrijfskleding', icoon: 'i-logo-shirt',
+    prijs: 'Op aanvraag', prijsKort: 'prijs op aanvraag',
+    titel: 'Je logo op je teamkleding',
+    lead: 'Je logo of bedrijfsnaam gedrukt of geborduurd op shirts, polo’s, hoodies en meer. Ook in kleine aantallen, volledig op aanvraag.',
+    kort: 'Je logo of bedrijfsnaam gedrukt of geborduurd op shirts, polo’s, hoodies en meer.',
+    fotos: [
+      ['zakelijk/bedrijfskleding/team-the-clique.jpg', 1180, 1448, 'Een team in bijpassende bedrijfskleding met hun logo'],
+      ['zakelijk/bedrijfskleding/hoodie-rug.jpg', 1180, 1466, 'Een hoodie met een groot logo op de rug'],
+      ['zakelijk/bedrijfskleding/vitalityfit.jpg', 1200, 1600, 'Een donker shirt met het logo van een sportschool'],
+      ['zakelijk/bedrijfskleding/team-groep.jpg', 1180, 1458, 'Een groep in bijpassende kleding met logo'],
+      ['zakelijk/bedrijfskleding/goudfolie-logo.jpg', 1200, 1600, 'Een logo in goudfolie op een grijze hoodie'],
+      ['zakelijk/bedrijfskleding/eli5.jpg', 1086, 1448, 'Een zwart shirt met een wit logo op borst en mouw'],
+      ['zakelijk/bedrijfskleding/crew-shirts.jpg', 902, 1600, 'Donkerblauwe shirts met de tekst Ganesha Crew'],
+    ],
+    voorbeelden: [
+      ['zakelijk/bedrijfskleding/team-the-clique.jpg', 1180, 1448, 'Een team in bijpassende bedrijfskleding met hun logo'],
+      ['zakelijk/bedrijfskleding/hoodie-rug.jpg', 1180, 1466, 'Een hoodie met een groot logo op de rug'],
+      ['zakelijk/bedrijfskleding/vitalityfit.jpg', 1200, 1600, 'Een donker shirt met het logo van een sportschool'],
+      ['zakelijk/bedrijfskleding/team-groep.jpg', 1180, 1458, 'Een groep in bijpassende kleding met logo'],
+      ['zakelijk/bedrijfskleding/goudfolie-logo.jpg', 1200, 1600, 'Een logo in goudfolie op een grijze hoodie'],
+      ['zakelijk/bedrijfskleding/eli5.jpg', 1086, 1448, 'Een zwart shirt met een wit logo op borst en mouw'],
+      ['zakelijk/bedrijfskleding/crew-shirts.jpg', 902, 1600, 'Donkerblauwe shirts met de tekst Ganesha Crew'],
+      ['zakelijk/bedrijfskleding/the-clique-drie.jpg', 'Drie mensen in bijpassende kleding met logo'],
+      ['zakelijk/bedrijfskleding/the-clique-duo.jpg', 'Twee mannen in zwarte shirts met logo'],
+      ['atelier/logo-persen.jpg', 'Een logo wordt op een wit shirt geperst'],
+      ['atelier/aan-de-transferpers.jpg', 'In het atelier aan de transferpers'],
+      ['atelier/shirt-op-pers.jpg', 'Een shirt wordt op de pers gelegd'],
+      ['atelier/transferpers.jpg', 'Een wit shirt onder de transferpers'],
+      ['atelier/folie-wieden.jpg', 'Folie wordt nauwkeurig uitgewied'],
+      ['atelier/folie-pellen.jpg', 'Een vel folie wordt van het snijvel gehaald'],
+      ['atelier/logo-uitlijnen.jpg', 'Een logo wordt uitgelijnd op een shirt'],
+      ['atelier/logo-shirt-handen.jpg', 'Een shirt met de tekst Beyond Dreams'],
+      ['atelier/logo-shirt-zwartwit.jpg', 'Een shirt met logo, in zwart-wit'],
+      ['atelier/shirt-beyond-dreams.jpg', 'Een wit shirt met de tekst Beyond Dreams'],
+    ],
+    studio: null,
+    opties: {
+      kop: 'Wat ik maak',
+      intro: 'Voor je team, je personeel of je eigen merk. We kiezen samen de kleding, de techniek en de plek van je logo.',
+      lijst: [
+        ['i-print', 'Bedrijfskleding bedrukken', 'Je logo of bedrijfsnaam gedrukt op shirts, polo’s, hoodies en meer.'],
+        ['i-logo-shirt', 'Bedrijfskleding borduren', 'Je logo of bedrijfsnaam geborduurd op borst, rug of mouw.'],
+        ['i-team', 'Teamkleding', 'Bijpassende kleding voor je hele team, met of zonder namen.'],
+        ['i-palette', 'In je huisstijl', 'Kleuren en logo afgestemd op je huisstijl, zodat alles bij elkaar past.'],
+      ],
+    },
+    weten: [['Prijs', 'Op aanvraag'], ['Technieken', 'Bedrukken of borduren'], ['Plaatsing', 'Borst, rug of mouw'], ['Aantallen', 'Vanaf 1 stuk']],
+    vragen: [
+      ['Wat kost bedrijfskleding met logo?', 'Dat hangt af van de kleding, de techniek en het aantal. Je krijgt altijd eerst een offerte.'],
+      ['Wat is beter: bedrukken of borduren?', 'Borduren oogt luxe en gaat lang mee, bedrukken is ideaal voor grote logo’s en veel kleur. Ik denk graag met je mee.'],
+      ['Kan ik ook een klein aantal bestellen?', 'Ja, ook kleine aantallen zijn mogelijk. Laat weten hoeveel stuks je nodig hebt.'],
+      ['Heb je nog geen logo?', 'Dan kan ik er een voor je ontwerpen. Bekijk ook het grafisch ontwerp in het zakelijke aanbod.'],
+    ],
+    woord: ['Logo', 'Op je teamkleding'],
+  },
+  {
+    slug: 'grafisch-ontwerp', voor: 'zakelijk', groep: 'zakelijk', naam: 'Grafisch ontwerp', icoon: 'i-pen',
+    prijs: 'Op aanvraag', prijsKort: 'prijs op aanvraag',
+    titel: 'Een gezicht voor je bedrijf',
+    lead: 'Logo’s, flyers, visitekaartjes, prijslijsten en meer, in een stijl die bij je bedrijf past. Klaar voor print, kleding en online.',
+    kort: 'Logo’s, flyers, visitekaartjes, prijslijsten en meer, in je eigen huisstijl.',
+    fotos: [
+      ['atelier/ontwerp-tablet.jpg', 'Een ontwerp wordt getekend op een tablet'],
+      ['zakelijk/grafisch/flyer-beautyhouse.jpg', 'Een flyer voor een beautysalon'],
+      ['zakelijk/grafisch/flyer-reparatie.jpg', 'Een kleurrijke flyer voor een reparatiezaak'],
+      ['zakelijk/grafisch/flyer-beauty.jpg', 'Een flyer voor een cosmeticasalon'],
+    ],
+    voorbeelden: [
+      ['zakelijk/grafisch/logo-henna.jpg', 'Een logo voor een henna artist in goud', 'fit'],
+      ['zakelijk/grafisch/visitekaartje-henna.jpg', 'De achterkant van een visitekaartje voor een henna artist', 'fit'],
+      ['zakelijk/grafisch/flyer-beautyhouse.jpg', 'Een flyer voor een beautysalon'],
+      ['zakelijk/grafisch/logo-essentials.jpg', 'Een logo met een gouden veer en sierlijke letters', 'fit'],
+      ['zakelijk/grafisch/visitekaartje-taxi.jpg', 'Een zwart-geel visitekaartje voor een taxibedrijf', 'fit'],
+      ['zakelijk/grafisch/visitekaartje-taxi-achter.jpg', 'De achterkant van het visitekaartje met QR-code', 'fit'],
+      ['zakelijk/grafisch/flyer-reparatie.jpg', 'Een kleurrijke flyer voor een reparatiezaak'],
+      ['zakelijk/grafisch/logo-kino.jpg', 'Een logo in sierlijke witte letters op zwart', 'fit'],
+      ['zakelijk/grafisch/logo-nagels.jpg', 'Een logo voor een nagelsalon met glitters', 'fit'],
+      ['zakelijk/grafisch/klantenkaart.jpg', 'Een klantenkaart voor een nagelsalon', 'fit'],
+      ['zakelijk/grafisch/huisregels.jpg', 'Een poster met huisregels voor een salon'],
+      ['zakelijk/grafisch/highlight-clientview.jpg', 'Een highlight-cover voor Instagram', 'fit'],
+      ['zakelijk/grafisch/logo-beauty.jpg', 'Een logo met een getekend gezicht en kleurrijke lippen', 'fit'],
+      ['zakelijk/grafisch/flyer-beauty.jpg', 'Een flyer voor een cosmeticasalon'],
+      ['zakelijk/grafisch/logo-customs.jpg', 'Een logo in roze en blauw graffitistijl', 'fit'],
+      ['zakelijk/grafisch/logo-pauw.jpg', 'Een rond logo met een pauwenveer', 'fit'],
+      ['zakelijk/grafisch/prijslijst.jpg', 'Een prijslijst in goud en crème'],
+      ['zakelijk/grafisch/logo-techvision.jpg', 'Een oranje logo voor een techbedrijf', 'fit'],
+      ['zakelijk/grafisch/logo-audio.jpg', 'Een logo voor een audiobedrijf op zwart', 'fit'],
+    ],
+    studio: null,
+    opties: {
+      kop: 'Wat ik ontwerp',
+      intro: 'Van een los visitekaartje tot een complete huisstijl. Alles in dezelfde stijl, zodat je bedrijf herkenbaar is.',
+      lijst: [
+        ['i-pen', 'Logo’s', 'Een logo dat past bij je bedrijf, klaar voor print, kleding en online.'],
+        ['i-sheet', 'Flyers en brochures', 'Voor een actie, opening of event, of om je aanbod overzichtelijk te laten zien.'],
+        ['i-card', 'Visitekaartjes en klantenkaarten', 'In de stijl van je logo en huisstijl.'],
+        ['i-list', 'Prijslijsten en huisregels', 'Duidelijk en mooi, voor in je zaak, op papier of online.'],
+        ['i-grid', 'Templates', 'Sjablonen voor social media of drukwerk die je zelf steeds opnieuw gebruikt.'],
+        ['i-palette', 'Brandingpakketten', 'Logo, kleuren en drukwerk in één pakket, zodat alles bij elkaar past.'],
+      ],
+    },
+    weten: [['Prijs', 'Op aanvraag'], ['Je krijgt', 'Bestanden klaar voor print en online'], ['Stijl', 'Afgestemd op je bedrijf'], ['Ook op', 'Kleding en event items']],
+    vragen: [
+      ['Wat kost een logo of flyer?', 'Dat hangt af van wat je nodig hebt. Je krijgt altijd eerst een offerte.'],
+      ['Kan ik mijn logo ook op kleding laten zetten?', 'Ja. Je logo kan ik ook drukken of borduren op bedrijfskleding, of gebruiken op event items.'],
+      ['Hoe begin ik?', 'Vertel kort wat je bedrijf doet en welke sfeer je zoekt. Voorbeelden die je mooi vindt helpen ook.'],
+    ],
+    woord: ['Logo', 'Jouw huisstijl'],
+  },
+  {
+    slug: 'event-items-zakelijk', voor: 'zakelijk', groep: 'zakelijk', naam: 'Zakelijke event items', icoon: 'i-gift',
+    prijs: 'Op aanvraag', prijsKort: 'prijs op aanvraag',
+    titel: 'Je merk in handen van je gasten',
+    lead: 'Relatiegeschenken, branding accessoires, goodiebags en welkomstborden in je eigen huisstijl. Voor openingen, jubilea, beurzen en bedrijfsfeesten.',
+    kort: 'Relatiegeschenken, branding accessoires en goodiebags in je eigen huisstijl.',
+    fotos: [
+      ['zakelijk/event-items/cadeaudozen.jpg', 'Zwarte en witte cadeaudozen met het logo van een beautysalon'],
+      ['zakelijk/event-items/spiegels-logo.jpg', 'Hartvormige handspiegels met het logo van een beautysalon'],
+      ['atelier/mok-logo-shirt.jpg', 'Een mok met het logo van Beyond Dreams'],
+    ],
+    voorbeelden: [
+      ['zakelijk/event-items/cadeaudozen.jpg', 'Zwarte en witte cadeaudozen met het logo van een beautysalon'],
+      ['zakelijk/event-items/spiegels-logo.jpg', 'Hartvormige handspiegels met het logo van een beautysalon'],
+      ['zakelijk/event-items/bedankkaartjes.jpg', 'Bedankkaartjes met het logo van een organisatie'],
+      ['zakelijk/event-items/mok-logo.jpg', 'Een mok met het logo van een koffiezaak'],
+      ['atelier/mok-logo-shirt.jpg', 'Een mok met het logo van Beyond Dreams'],
+      ['atelier/mok-logo-zwartwit.jpg', 'Een mok met logo, in zwart-wit'],
+      ['particulier/overig/flesjes-logo.jpg', 'Kleine flesjes met een eigen etiket'],
+      ['atelier/mok-meetlint.jpg', 'Een witte mok met een meetlint en handschoenen'],
+      ['atelier/mok-opmeten.jpg', 'Een mok wordt opgemeten voor het ontwerp'],
+      ['atelier/mok-meten.jpg', 'Een mok wordt opgemeten met een meetlint'],
+      ['atelier/mok-tape.jpg', 'Een ontwerp wordt op een mok vastgezet'],
+      ['atelier/mok-hittepistool.jpg', 'Een mok wordt afgewerkt met een hittepistool'],
+      ['atelier/mok-verwarmen.jpg', 'Een mok wordt verwarmd'],
+      ['atelier/mok-afwerken.jpg', 'Een mok wordt na het persen afgewerkt'],
+      ['atelier/verpakt.jpg', 'Een item netjes verpakt met een kaartje'],
+    ],
+    studio: null,
+    opties: {
+      kop: 'Wat ik maak',
+      intro: 'Er kan veel, dus vraag gerust wat er mogelijk is. Alles in de stijl van je bedrijf of event.',
+      lijst: [
+        ['i-gift', 'Bedrijfs- en relatiegeschenken', 'Gepersonaliseerde cadeaus voor klanten, partners of je eigen team.'],
+        ['i-mug', 'Branding accessoires', 'Mokken, spiegels, flesjes en andere items met je logo.'],
+        ['i-easel', 'Welkomstborden voor bedrijfsevents', 'Een welkomstbord in je huisstijl voor openingen, jubilea, beurzen en bedrijfsfeesten.'],
+        ['i-bag', 'Goodiebags en bedankjes', 'Goodiebags en bedankjes voor je gasten, in de stijl van je event.'],
+      ],
+    },
+    weten: [['Prijs', 'Op aanvraag'], ['Aantallen', 'Klein of groot'], ['Stijl', 'In je eigen huisstijl'], ['Levering', 'Persoonlijk bezorgd en opgezet op locatie']],
+    vragen: [
+      ['Wat kost het?', 'Dat hangt af van het item en het aantal. Je krijgt altijd eerst een offerte.'],
+      ['Kunnen de items in mijn huisstijl?', 'Ja. Ik gebruik je logo, kleuren en lettertype, zodat alles bij je merk past.'],
+      ['Kun je ook alles op locatie neerzetten?', 'Ja, ik breng bedankjes en welkomstborden persoonlijk langs en zet ze op locatie voor je op.'],
+    ],
+    woord: ['Merk', 'Voor je gasten'],
+  },
 ];
 
 const GROEPEN = [
@@ -180,6 +439,27 @@ const between = (s, start, end) => {
   if (a < 0 || b < 0) throw new Error(`niet gevonden: ${start}`);
   return [a, b + end.length];
 };
+
+// ---------- foto's ----------
+// Een foto is ['pad', 'omschrijving'] of ['pad', 'omschrijving', 'fit'] (logo's: helemaal tonen op wit).
+// De oude vorm ['pad', breedte, hoogte, 'omschrijving'] werkt ook. De maat wordt uit het bestand gelezen.
+function maat(f) {
+  const b = readFileSync(join(root, 'fotos', f));
+  let i = 2;
+  while (i < b.length) {
+    if (b[i] !== 0xff) { i++; continue; }
+    const m = b[i + 1];
+    const len = b.readUInt16BE(i + 2);
+    if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
+    i += 2 + len;
+  }
+  throw new Error(`geen maat gevonden: ${f}`);
+}
+function foto(e) {
+  if (typeof e[1] === 'number') return { f: e[0], w: e[1], h: e[2], alt: e[3], fit: e[4] === 'fit' };
+  const [w, h] = maat(e[0]);
+  return { f: e[0], w, h, alt: e[1], fit: e[2] === 'fit' };
+}
 
 // ---------- het menu, voor elke pagina gelijk ----------
 function navLinks(huidig, opHome) {
@@ -258,7 +538,7 @@ const head = (titel, beschrijving) => home.slice(0, home.indexOf('<body>'))
   .replace(/<title>[^<]*<\/title>/, `<title>${titel}</title>`)
   .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${beschrijving}">`)
   .replace(/<script>[\s\S]*?<\/script>/, `<script>
-    // Dienstpagina's zijn voor particulieren; de zakelijke versie volgt later.
+    // Dienstpagina: de modus (particulier of zakelijk) staat vast in data-mode hierboven.
     document.documentElement.classList.add('js');
   </script>`);
 const footer = home.slice(...between(home, '<footer class="footer">', '</footer>'))
@@ -268,16 +548,22 @@ const footer = home.slice(...between(home, '<footer class="footer">', '</footer>
 
 // ---------- een dienstpagina ----------
 function pagina(d) {
-  const anderen = DIENSTEN.filter((x) => x !== d);
+  const voor = d.voor || 'particulier';
+  const zakelijk = voor === 'zakelijk';
+  const anderen = DIENSTEN.filter((x) => x !== d && (x.voor || 'particulier') === voor);
   const studioItems = [['hoodie', 'Hoodie'], ['romper', 'Rompertje'], ['towel', 'Handdoek'], ['board', 'Welkomstbord']];
-  const fotoTegels = d.fotos.map(([f, w, h, alt], i) =>
-    `        <figure class="tile tile--photo" data-reveal style="--i:${i}"><button type="button" aria-label="Bekijk groot: ${esc(alt.toLowerCase())}"><img src="fotos/werk/${f}" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy"></button><figcaption>${esc(d.naam)}</figcaption></figure>`);
+  // Eén rij van vier tegels; de overige foto's staan verborgen klaar voor de slider.
+  const alleFotos = (d.voorbeelden || d.fotos).map(foto);
+  const ZICHTBAAR = 3;
+  const extra = alleFotos.length - ZICHTBAAR;
+  const fotoTegels = alleFotos.map(({ f, w, h, alt, fit }, i) =>
+    `        <figure class="tile tile--photo${fit ? ' tile--fit' : ''}"${i < ZICHTBAAR ? ` data-reveal style="--i:${i + (i ? 1 : 0)}"` : ' hidden'}><button type="button" aria-label="Bekijk groot: ${esc(alt.toLowerCase())}"><img src="fotos/${f}" width="${w}" height="${h}" alt="${esc(alt)}" loading="lazy"></button><figcaption>${esc(d.naam)}</figcaption>${i === ZICHTBAAR - 1 && extra > 0 ? `<span class="tile__more" aria-hidden="true">+${extra} foto’s</span>` : ''}</figure>`);
   fotoTegels.splice(1, 0, `        <div class="tile tile--a" data-reveal style="--i:1"><span class="tile__word">${esc(d.woord[0])}</span><span class="tile__cap">${esc(d.woord[1])}</span></div>`);
 
   return `<!doctype html>
 ${head(`${esc(d.naam)} · Beyond Dreams`, esc(d.lead))
   .replace('<!doctype html>\n', '')
-  .replace('data-mode="particulier"', 'data-mode="particulier" data-page="dienst"')}<body>
+  .replace('data-mode="particulier"', `data-mode="${voor}" data-page="dienst"`)}<body>
   <!-- Deze pagina is gemaakt met tools/maak-paginas.mjs. Pas de tekst daar aan en draai het script opnieuw. -->
   ${sprite}
 
@@ -285,8 +571,8 @@ ${head(`${esc(d.naam)} · Beyond Dreams`, esc(d.lead))
 
   <div class="modebar">
     <div class="modebar__tabs" role="group" aria-label="Kies voor wie">
-      <a class="modebar__tab" href="index.html" aria-current="true">Particulier</a>
-      <a class="modebar__tab" href="index.html?voor=zakelijk">Zakelijk</a>
+      <a class="modebar__tab" href="index.html"${zakelijk ? '' : ' aria-current="true"'}>Particulier</a>
+      <a class="modebar__tab" href="index.html?voor=zakelijk"${zakelijk ? ' aria-current="true"' : ''}>Zakelijk</a>
     </div>
   </div>
 
@@ -319,7 +605,7 @@ ${head(`${esc(d.naam)} · Beyond Dreams`, esc(d.lead))
       </p>
     </div>
     <figure class="hero__photos" aria-label="${esc(d.naam)} uit het atelier">
-${d.fotos.map(([f, w, h, alt], i) => `      <img${i === 0 ? ' class="is-current"' : ''} src="fotos/werk/${f}" width="${w}" height="${h}" alt="${esc(alt)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy"'}>`).join('\n')}
+${d.fotos.map(foto).map(({ f, w, h, alt }, i) => `      <img${i === 0 ? ' class="is-current"' : ''} src="fotos/${f}" width="${w}" height="${h}" alt="${esc(alt)}"${i === 0 ? ' fetchpriority="high"' : ' loading="lazy"'}>`).join('\n')}
     </figure>
   </header>
 
@@ -359,7 +645,7 @@ ${d.weten.map(([k, v]) => `        <div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></di
     <section class="examples" id="voorbeelden" aria-labelledby="voorbeelden-title">
       <div class="work__head wrap">
         <h2 class="head" id="voorbeelden-title" data-reveal>Voorbeelden</h2>
-        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto om hem groot te bekijken.</p>
+        <p data-reveal style="--i:1">Een greep uit eerder werk. Klik op een foto en blader door ${alleFotos.length > ZICHTBAAR ? `alle ${alleFotos.length} foto’s` : 'de foto’s'}.</p>
       </div>
       <div class="tiles">
 ${fotoTegels.join('\n')}
@@ -397,7 +683,9 @@ ${anderen.map((x, i) => `        <li data-reveal style="--i:${i % 2}"><a href="$
           <label class="sr-only" for="c-mail">E-mail</label>
           <input class="field" id="c-mail" name="email" type="email" placeholder="E-mail" autocomplete="email" required>
           <label class="sr-only" for="c-phone">Telefoonnummer</label>
-          <input class="field" id="c-phone" name="telefoon" type="tel" placeholder="Telefoonnummer" autocomplete="tel">
+          <input class="field" id="c-phone" name="telefoon" type="tel" placeholder="Telefoonnummer" autocomplete="tel">${zakelijk ? `
+          <label class="sr-only" for="c-company">Bedrijfsnaam</label>
+          <input class="field" id="c-company" name="bedrijf" type="text" placeholder="Bedrijfsnaam" autocomplete="organization">` : ''}
           <label class="sr-only" for="c-idea">Je idee</label>
           <textarea class="field" id="c-idea" name="idee" placeholder="Vertel kort wat je idee is en voor welke gelegenheid het bedoeld is"></textarea>
           <button class="coupon__submit" type="submit">Verstuur aanvraag</button>

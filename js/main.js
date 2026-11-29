@@ -191,13 +191,57 @@ document.querySelectorAll('[data-set-mode]').forEach((b) => b.addEventListener('
   if (!box || !box.showModal) return;
   const img = box.querySelector('img');
   const cap = box.querySelector('p');
-  document.querySelectorAll('.tile--photo button').forEach((b) => b.addEventListener('click', () => {
+  // Vorige en volgende: bladeren door de foto's van dezelfde galerij.
+  const mk = (cls, label, txt) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = `lightbox__nav ${cls}`; b.setAttribute('aria-label', label); b.textContent = txt;
+    box.append(b);
+    return b;
+  };
+  const prev = mk('lightbox__nav--prev', 'Vorige foto', '←');
+  const next = mk('lightbox__nav--next', 'Volgende foto', '→');
+  let group = [];
+  let at = 0;
+  const show = (i) => {
+    at = (i + group.length) % group.length;
+    const b = group[at];
     const src = b.querySelector('img');
+    img.classList.remove('is-shown');
+    img.onload = () => img.classList.add('is-shown');
     img.src = src.currentSrc || src.src;
     img.alt = src.alt;
+    if (img.complete) img.classList.add('is-shown');
+    // de buren alvast laden, zodat bladeren direct gaat
+    [at - 1, at + 1].forEach((j) => { const n = group[(j + group.length) % group.length]; if (n) new Image().src = n.querySelector('img').src; });
     cap.textContent = b.closest('figure').querySelector('figcaption')?.textContent || '';
+    if (group.length > 1) {
+      const n = document.createElement('span');
+      n.className = 'lightbox__count';
+      n.textContent = `${at + 1} van ${group.length}`;
+      cap.append(n);
+    }
+    prev.hidden = next.hidden = group.length < 2;
+  };
+  document.querySelectorAll('.tile--photo button').forEach((b) => b.addEventListener('click', () => {
+    group = [...b.closest('.tiles').querySelectorAll('.tile--photo button')];
+    show(group.indexOf(b));
     box.showModal();
   }));
+  prev.addEventListener('click', () => show(at - 1));
+  next.addEventListener('click', () => show(at + 1));
+  box.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowLeft') show(at - 1);
+    if (e.key === 'ArrowRight') show(at + 1);
+  });
+  // vegen op een telefoon
+  let x0 = null;
+  box.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  box.addEventListener('touchend', (e) => {
+    if (x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) > 40 && group.length > 1) show(at + (dx < 0 ? 1 : -1));
+  });
   box.querySelector('[data-close]').addEventListener('click', () => box.close());
   box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
 })();
